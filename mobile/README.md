@@ -70,7 +70,7 @@ Yerel depoda `android/app/enerji-radar-release.jks` ile imzalama için hazırlan
 ## Android yapılandırması
 
 - `applicationId`: `tr.enerjiradar.enerji_radar` · `minSdk 24` · `targetSdk/compileSdk`: Flutter varsayılanı (36).
-- İzinler: `INTERNET`, `POST_NOTIFICATIONS` (Android 13+). Konum/kamera/kişiler izni yoktur.
+- İzinler: `INTERNET`, `POST_NOTIFICATIONS` (Android 13+) ve eklentilerden gelen normal izinler (WAKE_LOCK, ACCESS_NETWORK_STATE, c2dm RECEIVE, Google Sign-In için biyometrik). Reklamsız sürümde `AD_ID` izni manifest birleştirmede kaldırılır. Konum/kamera/kişiler izni yoktur.
 - `usesCleartextTraffic=false` + `res/xml/network_security_config.xml` (yalnızca HTTPS).
 - AdMob uygulama kimliği manifest'te Google'ın resmi test kimliğidir (`ca-app-pub-3940256099942544~3347511713`); canlıda kendi AdMob kimliğinizle değiştirin.
 - `android/allowBackup="false"` (yerel favori/alarm yedeklerinin bulut yedeğine taşınmaması için).

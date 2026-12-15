@@ -24,7 +24,7 @@ Play Console → **App content → Data safety**. Aşağıdaki cevaplar bu sür�
 | Konum | Hayır | — | — | — | Konum izni istenmez |
 | Finansal bilgiler | Hayır | — | — | — | Ödeme/abonelik yok; portföy simülatörü yalnızca cihazda/sunucuda anlık hesaplama, kullanıcıya bağlanmaz |
 | Sağlık / fitness, mesajlar, fotoğraflar, kişiler, takvim, ses | Hayır | — | — | — | Erişim yok |
-| Reklam kimliği (AAID) | Hayır | — | — | — | Reklamlar kapalı |
+| Reklam kimliği (AAID) | Hayır | — | — | — | Reklamlar kapalı; AdMob'un getirdiği `com.google.android.gms.permission.AD_ID` izni manifest birleştirmede `tools:node="remove"` ile kaldırılmıştır. Play Services'ın eklediği `ACCESS_ADSERVICES_*` imza düzeyi izinleri reklam SDK'sı başlatılmadığı için veri toplamaz |
 
 > **Önemli:** Anonim kullanımda hiçbir veri toplanmaz. Formda "Veri toplama isteğe bağlıdır" (Veri toplama isteğe bağlı) seçeneği işaretlenir; silme talebi seçeneği "Evet" olarak işaretlenir ve gizlilik URL'si verilir.
 
