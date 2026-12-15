@@ -121,7 +121,7 @@ Kaynak: [`mobile/`](mobile/) · ayrıntılar: [`mobile/README.md`](mobile/README
 cd mobile
 flutter pub get
 flutter analyze           # 0 sorun
-flutter test              # 14 test (repository + widget + demo akışları)
+flutter test              # 9 test (repository + widget + demo akışları)
 flutter build apk --release
 # Canlı API ile derleme:
 flutter build apk --release --dart-define=API_BASE_URL=https://api.enerjiradar.example
@@ -139,7 +139,7 @@ flutter build apk --release --dart-define=API_BASE_URL=https://api.enerjiradar.e
 | Paket | Kapsam |
 | :--- | :--- |
 | Backend (`pytest`) | **143+ test**: sağlık, seed, migrasyonlar (upgrade/downgrade/PostgreSQL offline DDL), analitik, EPİAŞ/TCMB/ENTSO-E/EPDK/R2/snapshot/tam mock ETL + idempotentlik, hava sağlayıcıları & lisans guard'ı, Firebase token doğrulama, alarm motoru, tüm REST uçları (favori/alarm sahipliği, rate limit 429, hata zarfı, OpenAPI), ML veri seti + LightGBM + walk-forward, PVGIS parse/istemci, portföy simülatörü |
-| Mobil (`flutter test`) | **14 test**: TR biçimlendirme, demo paketi sözleşmeleri, favori çözümleme, portföy matematiği, grafik çizimi, Panel→Santraller→Detay akışı, Makro gaz + portföy, Profil yerel alarm oluşturma/kapatma |
+| Mobil (`flutter test`) | **9 test**: TR biçimlendirme, demo paketi sözleşmeleri, favori çözümleme, portföy matematiği, grafik çizimi, Panel→Santraller→Detay akışı, Makro gaz + portföy, Profil yerel alarm oluşturma/kapatma |
 
 ## Dokümantasyon
 

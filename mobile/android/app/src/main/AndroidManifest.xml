@@ -1,8 +1,11 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
     <!-- Public data APIs, OpenStreetMap tiles, optional Firebase/FCM. All over HTTPS. -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <!-- Android 13+ runtime notification permission for FCM alerts. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <!-- Ads are disabled in this release (ADS_ENABLED=false): strip the transitive Advertising ID permission. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove"/>
 
     <application
         android:label="Enerji Radar TR"
