@@ -1,0 +1,97 @@
+name: Android CI & Release APK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "mobile/**"
+      - ".github/workflows/android-ci.yml"
+  pull_request:
+    paths:
+      - "mobile/**"
+      - ".github/workflows/android-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: android-ci-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  android:
+    name: Analyze, test & build release APK (demo/offline default)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Set up Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: "3.50.3"
+          channel: stable
+          cache: true
+
+      - name: Install dependencies
+        run: flutter pub get
+
+      - name: Analyze
+        run: flutter analyze
+
+      - name: Widget & unit tests
+        run: flutter test --reporter expanded
+
+      - name: Build release APK (universal)
+        run: flutter build apk --release --build-name 1.0.0 --build-number 1
+
+      - name: Build release App Bundle (AAB)
+        run: flutter build appbundle --release --build-name 1.0.0 --build-number 1
+
+      - name: Stage release artifacts
+        run: |
+          mkdir -p ../releases
+          cp build/app/outputs/flutter-apk/app-release.apk ../releases/enerji-radar-tr-v1.0.0.apk
+          (cd ../releases && sha256sum enerji-radar-tr-v1.0.0.apk > enerji-radar-tr-v1.0.0.apk.sha256)
+          ls -lh ../releases
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: enerji-radar-tr-v1.0.0-apk
+          path: |
+            releases/enerji-radar-tr-v1.0.0.apk
+            releases/enerji-radar-tr-v1.0.0.apk.sha256
+          if-no-files-found: error
+
+      - name: Upload AAB artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: enerji-radar-tr-v1.0.0-aab-unsigned-for-play
+          path: mobile/build/app/outputs/bundle/release/app-release.aab
+          if-no-files-found: error
+
+      - name: Commit APK to releases/ (main only)
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        working-directory: .
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add releases/enerji-radar-tr-v1.0.0.apk releases/enerji-radar-tr-v1.0.0.apk.sha256
+          if git diff --cached --quiet; then
+            echo "APK unchanged; nothing to commit."
+          else
+            git commit -m "CI: Enerji Radar TR v1.0.0 APK (demo/offline build) [skip ci]"
+            git push
+          fi

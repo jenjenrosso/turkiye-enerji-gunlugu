@@ -1,0 +1,10 @@
+# Copy this file to android/key.properties and fill in your own release/upload key.
+# NEVER commit key.properties or the .jks file to version control.
+#
+# Generate a key with:
+#   keytool -genkeypair -v -keystore android/app/upload-keystore.jks -storetype PKCS12 \
+#     -keyalg RSA -keysize 2048 -validity 10000 -alias upload
+storeFile=enerji-radar-release.jks
+storePassword=change-me
+keyAlias=enerji-radar
+keyPassword=change-me

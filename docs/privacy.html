@@ -1,0 +1,117 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Enerji Radar TR — Gizlilik Politikası</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 840px; margin: 0 auto; padding: 28px 20px 64px; line-height: 1.65; }
+    h1 { font-size: 1.7rem; margin-bottom: 4px; }
+    h2 { font-size: 1.15rem; margin-top: 28px; }
+    .meta { opacity: .7; font-size: .9rem; }
+    .box { border: 1px solid rgba(127,127,127,.35); border-radius: 12px; padding: 14px 16px; margin: 18px 0; }
+    code { font-size: .92em; }
+    ul { padding-left: 22px; }
+    footer { margin-top: 40px; font-size: .85rem; opacity: .7; }
+  </style>
+</head>
+<body>
+  <h1>Enerji Radar TR — Gizlilik Politikası</h1>
+  <p class="meta">Son güncelleme: 16 Aralık 2026 · Sürüm 1.0.0 · Uygulama paketi: <code>tr.enerjiradar.enerji_radar</code></p>
+
+  <div class="box">
+    <strong>Özet:</strong> Enerji Radar TR bağımsız bir analiz uygulamasıdır. Uygulamayı indirdiğinizde ve anonim kullandığınızda
+    <strong>hiçbir kişisel verinizi toplamayız, sunucuya göndermeyiz veya üçüncü taraflarla paylaşmayız</strong>. Google ile giriş
+    tamamen isteğe bağlıdır ve yalnızca favorileriniz ile alarm kurallarınızı yedeklemek/senkronize etmek için kullanılır.
+  </div>
+
+  <h2>1. Veri Sorumlusu ve İletişim</h2>
+  <p>
+    Bu uygulama bireysel bir geliştirici tarafından yayımlanmaktadır ve EPDK, EPİAŞ, TEİAŞ, TCMB veya herhangi bir kamu kurumuyla
+    resmi bağlantılı değildir. Gizlilik soruları ve talepleriniz için:
+    <a href="https://github.com/jenjenrosso/turkiye-enerji-gunlugu/issues">github.com/jenjenrosso/turkiye-enerji-gunlugu/issues</a>.
+  </p>
+
+  <h2>2. Anonim Kullanımda İşlenen Veriler</h2>
+  <p>
+    Piyasa fiyatları, üretim, santral, rüzgar, hava durumu, doğal gaz, baraj, tarife ve Avrupa karşılaştırma verileri
+    <strong>hesap açmadan ve giriş yapmadan</strong> görüntülenebilir. Bu kullanımda uygulama:
+  </p>
+  <ul>
+    <li>Ad, e-posta, telefon numarası veya kişi listesi gibi kimlik bilgilerinizi toplamaz.</li>
+    <li>Konum izni istemez; il/ilçe seçimleri yalnızca cihaz üzerinde tutulur.</li>
+    <li>Favorilerinizi ve alarm kurallarınızı yalnızca cihazınızın yerel depolamasında (SharedPreferences) saklar.</li>
+    <li>Reklam kimliği (AAID) toplamaz; bu sürümde reklamlar kapalıdır (<code>ADS_ENABLED=false</code>).</li>
+  </ul>
+  <p>
+    Sunucu günlükleri, hizmet güvenliği ve hız sınırlaması amacıyla IP adresi ve istek zamanı gibi standart teknik verileri geçici
+    olarak işleyebilir; bu veriler kimliklendirme amacıyla kullanılmaz.
+  </p>
+
+  <h2>3. Google ile Giriş (İsteğe Bağlı)</h2>
+  <p>
+    Google ile giriş yapmayı seçerseniz, Firebase Authentication (Google Sign-In) aracılığıyla aşağıdaki bilgiler alınır ve
+    hesabınızın teknik kimliğiyle birlikte sunucumuzda saklanır:
+  </p>
+  <ul>
+    <li>Firebase kullanıcı kimliği (UID) ve Google hesabınıza ait e-posta adresi ve görünen ad (profil adı),</li>
+    <li>Favori listeleriniz (santral / il / ilçe kimliği),</li>
+    <li>Alarm kurallarınız (alarm türü, hedef, eşik değeri, işlemci),</li>
+    <li>Anlık bildirimleri etkinleştirdiyseniz FCM cihaz token'ı.</li>
+  </ul>
+  <p>
+    Bu veriler yalnızca uygulama işlevini sağlamak (hesaplar arası senkronizasyon ve bildirim gönderimi) için kullanılır; üçüncü
+    taraflarla paylaşılmaz, reklam amacıyla işlenmez ve satılmaz. Hesabınızdan çıktığınızda cihazdaki oturum sonlandırılır;
+    silinmesini istediğinizde yukarıdaki iletişim adresinden talep oluşturabilirsiniz.
+  </p>
+
+  <h2>4. Anlık Bildirimler (FCM)</h2>
+  <p>
+    Bildirimleri etkinleştirirseniz Firebase Cloud Messaging üzerinden cihazınıza bir token atanır. Bu token yalnızca oluşturduğunuz
+    alarm kuralları tetiklendiğinde bildirim iletilmesi amacıyla sunucumuzda saklanır. Cihaz ayarlarından bildirimleri dilediğiniz
+    zaman kapatabilirsiniz.
+  </p>
+
+  <h2>5. Üçüncü Taraf Hizmetler</h2>
+  <ul>
+    <li><strong>Google Firebase (Auth, Cloud Messaging):</strong> yalnızca giriş ve push özellikleri kullanıldığında devreye girer.</li>
+    <li><strong>OpenStreetMap haritaları:</strong> Rüzgar Haritası ekranında harita döşemeleri OpenStreetMap sunucularından alınır; bu isteklerde IP adresiniz OpenStreetMap Vakfı'na iletilir. Harita döşemeleri yüklenemezse dahi il/ilçe işaretleri görüntülenir.</li>
+    <li><strong>Hava verisi / PVGIS:</strong> Tüm veriler kendi sunucumuz üzerinden alınır; uygulama EPİAŞ, TCMB, ENTSO-E, hava sağlayıcıları veya PVGIS'e doğrudan istek göndermez.</li>
+    <li><strong>Reklamlar (gelecekte etkinleştirilirse):</strong> Google AdMob kullanılabilir; bu durumda AdMob'un kendi gizlilik politikası ve veri toplama uygulamaları geçerli olur ve Play Data Safety beyanı güncellenir. Mevcut sürümde reklam SDK'sı başlatılmaz.</li>
+  </ul>
+
+  <h2>6. Veri Güvenliği ve Saklama Süresi</h2>
+  <p>
+    Sunucu iletişimi yalnızca HTTPS üzerinden (TLS) yapılır; uygulama düz metin (cleartext) trafiğe izin vermez. Hesap verileriniz
+    siz hesabınızı kullanmaya devam ettiğiniz sürece veya silme talebiniz işlenene kadar saklanır. Cihazınızdaki yerel favori ve
+    alarm verileri uygulamayı kaldırdığınızda silinir.
+  </p>
+
+  <h2>7. Çocukların Gizliliği</h2>
+  <p>
+    Uygulama 13 yaş altı çocuklara yönelik değildir; bilerek 13 yaş altı çocuklardan kişisel veri toplamıyoruz.
+  </p>
+
+  <h2>8. Haklarınız (KVKK / GDPR)</h2>
+  <p>
+    6698 sayılı KVKK ve yürürlükteki veri koruma mevzuatı kapsamında verilerinize erişme, düzeltilmesini, silinmesini veya
+    işlenmesine itiraz etme haklarına sahipsiniz. Talepleriniz için GitHub Issues üzerinden bizimle iletişime geçebilirsiniz.
+  </p>
+
+  <h2>9. Değişiklikler</h2>
+  <p>
+    Bu politika güncellendiğinde bu sayfadaki "Son güncelleme" tarihi değiştirilir. Önemli değişikliklerde uygulama içindeki
+    Yasal Uyarı ekranından bilgilendirme yapılır.
+  </p>
+
+  <h2>10. Yasal Uyarı</h2>
+  <p>
+    Uygulamadaki fiyat, üretim, hava durumu ve analiz verileri kamuya açık kaynaklardan derlenir, bilgilendirme amaçlıdır ve
+    yatırım tavsiyesi değildir. Uygulama hiçbir kamu kurumuyla resmi bağlantılı değildir.
+  </p>
+
+  <footer>© 2026 Enerji Radar TR · Bağımsız analiz platformu</footer>
+</body>
+</html>
+
