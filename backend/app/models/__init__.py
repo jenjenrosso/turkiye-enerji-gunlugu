@@ -21,7 +21,7 @@ from app.models.market import (
     HourlyPlantGeneration,
 )
 from app.models.plants import PlantOutagePMS, PowerPlant
-from app.models.users import User, UserAlert, UserFavorite
+from app.models.users import AlertLog, User, UserAlert, UserFavorite
 from app.models.weather import WeatherForecast, WindRitmForecast
 
 __all__ = [
@@ -47,4 +47,5 @@ __all__ = [
     "User",
     "UserFavorite",
     "UserAlert",
+    "AlertLog",
 ]

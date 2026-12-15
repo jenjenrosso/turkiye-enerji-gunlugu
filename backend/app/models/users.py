@@ -13,6 +13,8 @@ from sqlalchemy import (
     Index,
     String,
     Text,
+    UniqueConstraint,
+    false,
     func,
     true,
 )
@@ -45,6 +47,9 @@ class User(Base):
     alerts: Mapped[list["UserAlert"]] = relationship(
         back_populates="user", cascade="all, delete-orphan", passive_deletes=True
     )
+    alert_logs: Mapped[list["AlertLog"]] = relationship(
+        cascade="all, delete-orphan", passive_deletes=True
+    )
 
 
 class UserFavorite(Base):
@@ -76,12 +81,17 @@ class UserAlert(Base):
     )
     alert_type: Mapped[str] = mapped_column(String(48), nullable=False)
     target_id: Mapped[int | None] = mapped_column(BIGINT, nullable=True)
+    # "province" | "district" for wind_threshold alerts, "plant" for plant_pms_outage.
+    target_type: Mapped[str | None] = mapped_column(String(16), nullable=True)
     threshold_value: Mapped[float | None] = mapped_column(Float, nullable=True)
     operator: Mapped[str | None] = mapped_column(String(4), nullable=True)
     is_enabled: Mapped[bool] = mapped_column(Boolean, nullable=False, default=True, server_default=true())
     last_triggered_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
 
     user: Mapped[User] = relationship(back_populates="alerts")
+    logs: Mapped[list["AlertLog"]] = relationship(
+        back_populates="alert", cascade="all, delete-orphan", passive_deletes=True
+    )
 
     __table_args__ = (
         CheckConstraint(sql_in("alert_type", ALERT_TYPES), name="alert_type_valid"),
@@ -89,6 +99,43 @@ class UserAlert(Base):
             f"operator IS NULL OR {sql_in('operator', ALERT_OPERATORS)}",
             name="operator_valid",
         ),
+        CheckConstraint(
+            "target_type IS NULL OR target_type IN ('plant', 'province', 'district')",
+            name="target_type_valid",
+        ),
         Index("ix_user_alerts_user_id_is_enabled", "user_id", "is_enabled"),
         Index("ix_user_alerts_alert_type_is_enabled", "alert_type", "is_enabled"),
+    )
+
+
+class AlertLog(Base):
+    """Delivery log for push notifications (dedupe + cooldown tracking)."""
+
+    __tablename__ = "alert_logs"
+
+    id: Mapped[int] = mapped_column(BIGINT, primary_key=True, autoincrement=True)
+    alert_id: Mapped[int] = mapped_column(
+        BIGINT, ForeignKey("user_alerts.id", ondelete="CASCADE"), nullable=False
+    )
+    user_id: Mapped[int] = mapped_column(
+        BIGINT, ForeignKey("users.id", ondelete="CASCADE"), nullable=False
+    )
+    alert_type: Mapped[str] = mapped_column(String(48), nullable=False)
+    dedupe_key: Mapped[str] = mapped_column(String(128), nullable=False)
+    title: Mapped[str] = mapped_column(String(160), nullable=False)
+    body: Mapped[str] = mapped_column(Text, nullable=False)
+    payload_json: Mapped[str | None] = mapped_column(Text, nullable=True)
+    sent_ok: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False, server_default=false())
+    error: Mapped[str | None] = mapped_column(String(255), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), nullable=False, server_default=func.now()
+    )
+
+    alert: Mapped[UserAlert] = relationship(back_populates="logs")
+
+    __table_args__ = (
+        UniqueConstraint("alert_id", "dedupe_key", name="uq_alert_logs_alert_id_dedupe_key"),
+        CheckConstraint(sql_in("alert_type", ALERT_TYPES), name="alert_type_valid"),
+        Index("ix_alert_logs_alert_id_created_at", "alert_id", "created_at"),
+        Index("ix_alert_logs_user_id_created_at", "user_id", "created_at"),
     )

@@ -89,6 +89,21 @@ class Settings(BaseSettings):
     )
     ecmwf_open_data_base_url: str = "https://data.ecmwf.int/forecasts"
 
+    # ------------------------------------------------------- Auth / API (Phase 3)
+    firebase_project_id: str | None = None
+    firebase_credentials_file: str | None = None
+    firebase_certs_url: str = (
+        "https://www.googleapis.com/robot/v1/metadata/x509/securetoken@system.gserviceaccount.com"
+    )
+    rate_limit_enabled: bool = True
+    rate_limit_default: str = "240/minute"
+    rate_limit_auth: str = "60/minute"
+    alerts_cooldown_hours: int = Field(default=6, ge=1, le=48)
+    weather_ondemand_enabled: bool = True
+    min_app_version: str = "1.0.0"
+    privacy_policy_url: str = "https://jenjenrosso.github.io/turkiye-enerji-gunlugu/privacy.html"
+    api_public_base_url: str = "https://api.enerjiradar.example"
+
     # ----------------------------------------------- Cloudflare R2 (optional)
     r2_account_id: str | None = None
     r2_access_key_id: str | None = None

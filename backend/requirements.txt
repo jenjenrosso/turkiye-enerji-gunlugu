@@ -12,3 +12,10 @@ openpyxl==3.1.5
 eccodes==2.50.1
 # On Linux, eccodes (pure-python wrapper) needs the bundled binary library package.
 eccodeslib==2.50.2.38; sys_platform == "linux"
+slowapi==0.1.10
+PyJWT[crypto]==2.15.1
+google-auth==2.63.7
+requests==2.34.2
+numpy==2.5.5
+scipy==1.18.1
+lightgbm==4.7.0

@@ -111,13 +111,19 @@ async def build_dashboard_snapshot(
     now = utcnow()
     as_of = ensure_utc(as_of_utc) if as_of_utc is not None else now
 
+    # Only rows at or before as_of count as "current"; tomorrow's published PTF rows are future data.
     latest_price = (
-        await session.execute(select(HourlyMarketPrice).order_by(HourlyMarketPrice.timestamp_utc.desc()).limit(1))
+        await session.execute(
+            select(HourlyMarketPrice)
+            .where(HourlyMarketPrice.timestamp_utc <= as_of)
+            .order_by(HourlyMarketPrice.timestamp_utc.desc())
+            .limit(1)
+        )
     ).scalar_one_or_none()
     last_finalized = (
         await session.execute(
             select(HourlyMarketPrice)
-            .where(HourlyMarketPrice.is_finalized.is_(True))
+            .where(HourlyMarketPrice.is_finalized.is_(True), HourlyMarketPrice.timestamp_utc <= as_of)
             .order_by(HourlyMarketPrice.timestamp_utc.desc())
             .limit(1)
         )
@@ -125,7 +131,7 @@ async def build_dashboard_snapshot(
     last_smf_row = (
         await session.execute(
             select(HourlyMarketPrice)
-            .where(HourlyMarketPrice.smf_try.is_not(None))
+            .where(HourlyMarketPrice.smf_try.is_not(None), HourlyMarketPrice.timestamp_utc <= as_of)
             .order_by(HourlyMarketPrice.timestamp_utc.desc())
             .limit(1)
         )
@@ -133,7 +139,7 @@ async def build_dashboard_snapshot(
     last_direction_row = (
         await session.execute(
             select(HourlyMarketPrice)
-            .where(HourlyMarketPrice.system_direction.is_not(None))
+            .where(HourlyMarketPrice.system_direction.is_not(None), HourlyMarketPrice.timestamp_utc <= as_of)
             .order_by(HourlyMarketPrice.timestamp_utc.desc())
             .limit(1)
         )
@@ -259,6 +265,7 @@ async def build_plants_leaderboard_snapshot(
     as_of_utc: datetime | None = None,
     window_hours: int = 24,
     limit: int = 50,
+    fuel_type: str | None = None,
 ) -> dict[str, Any]:
     """Build ``plants_leaderboard.json`` (top plants by generation in the last N hours)."""
     now = utcnow()
@@ -308,6 +315,8 @@ async def build_plants_leaderboard_snapshot(
         .order_by(generation_sum.desc(), PowerPlant.id.asc())
         .limit(limit)
     )
+    if fuel_type:
+        stmt = stmt.where(PowerPlant.fuel_type == fuel_type)
     rows = (await session.execute(stmt)).all()
 
     items: list[dict[str, Any]] = []

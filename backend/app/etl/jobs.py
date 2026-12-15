@@ -98,7 +98,9 @@ from app.models import (
 from app.etl.weather import build_weather_provider, resolve_weather_provider_name
 from app.etl.weather.mock_provider import MockWeatherProvider
 from app.etl.weather.sync import sync_weather_forecasts
+from app.services.alert_engine import evaluate_alerts
 from app.services.analytics import compute_hourly_metrics
+from app.services.fcm import NoopFcmSender, build_fcm_sender
 from app.services.r2_storage import R2Storage
 from app.services.snapshot import SnapshotExporter
 
@@ -138,6 +140,7 @@ ALL_TASKS: tuple[str, ...] = (
     "entsoe",
     "weather",
     "snapshots",
+    "alerts",
 )
 
 
@@ -1408,6 +1411,7 @@ class EtlContext:
     r2: R2Storage | None = None
     kgup_wind_avg_mw: float | None = None
     weather_provider: Any | None = None
+    fcm_sender: Any | None = None
 
 
 def build_context(
@@ -1464,12 +1468,13 @@ def build_context(
         entsoe_source=entsoe_source,
         r2=r2,
         weather_provider=weather_provider,
+        fcm_sender=NoopFcmSender() if mock else None,
     )
 
 
 async def close_context(context: EtlContext) -> None:
     """Close HTTP clients owned by the context sources (best effort)."""
-    for obj in (context.source, context.tcmb_source, context.entsoe_source, context.weather_provider, context.r2):
+    for obj in (context.source, context.tcmb_source, context.entsoe_source, context.weather_provider, context.r2, context.fcm_sender):
         closer = getattr(obj, "aclose", None)
         if callable(closer):
             try:
@@ -1542,6 +1547,13 @@ async def execute_named_task(
         exporter = SnapshotExporter(context.r2)
         export_result = await exporter.export(session, as_of_utc=now, kgup_wind_mw=context.kgup_wind_avg_mw)
         return [TaskResult("snapshots", len(export_result.files), export_result.summary())]
+    if task == "alerts":
+        sender = context.fcm_sender
+        if sender is None:
+            sender = build_fcm_sender(context.settings)
+            context.fcm_sender = sender
+        alert_result = await evaluate_alerts(session, fcm_sender=sender, now=now, settings=context.settings)
+        return [TaskResult("alerts", alert_result.triggered, alert_result.to_dict())]
     if task == "epdk_sample":
         if not (context.mock or DEFAULT_EPDK_SAMPLE_PATH.is_file()):
             return []
@@ -1642,8 +1654,9 @@ async def run_full_etl(
         await run("ritm", today)
         await run("weather", today)
 
-        # 5) Public JSON snapshots (R2 upload if enabled)
+        # 5) Public JSON snapshots (R2 upload if enabled) + push alert evaluation
         await run("snapshots", today)
+        await run("alerts", today)
 
     errors = [item for item in results if item.get("status") == "error"]
     return {
@@ -1693,7 +1706,7 @@ def build_schedule_plan() -> list[dict[str, Any]]:
             "id": "hourly_pipeline",
             "trigger": "cron",
             "minute": 5,
-            "tasks": ["markets", "generation", "consumption", "plant_generation", "snapshots"],
+            "tasks": ["markets", "generation", "consumption", "plant_generation", "snapshots", "alerts"],
         },
         {
             "id": "weather_6h",
@@ -1707,7 +1720,7 @@ def build_schedule_plan() -> list[dict[str, Any]]:
             "trigger": "cron",
             "hour": 14,
             "minute": 15,
-            "tasks": ["markets", "markets_tomorrow", "gas", "dams", "fx", "entsoe", "uevm", "renewables", "snapshots"],
+            "tasks": ["markets", "markets_tomorrow", "gas", "dams", "fx", "entsoe", "uevm", "renewables", "snapshots", "alerts"],
         },
     ]
 
@@ -1740,9 +1753,9 @@ def create_scheduler(engine: AsyncEngine, *, mock: bool = False, settings: Setti
     plan_tasks = {
         "ritm_10min": ["ritm"],
         "pms_dgp_15min": ["pms", "dgp"],
-        "hourly_pipeline": ["markets", "generation", "consumption", "plant_generation", "snapshots"],
+        "hourly_pipeline": ["markets", "generation", "consumption", "plant_generation", "snapshots", "alerts"],
         "weather_6h": ["weather"],
-        "daily_1415": ["markets", "markets_tomorrow", "gas", "dams", "fx", "entsoe", "uevm", "renewables", "snapshots"],
+        "daily_1415": ["markets", "markets_tomorrow", "gas", "dams", "fx", "entsoe", "uevm", "renewables", "snapshots", "alerts"],
     }
     for item in build_schedule_plan():
         kwargs: dict[str, Any] = {

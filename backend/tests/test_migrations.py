@@ -32,6 +32,7 @@ EXPECTED_TABLES = {
     "users",
     "user_favorites",
     "user_alerts",
+    "alert_logs",
 }
 
 
