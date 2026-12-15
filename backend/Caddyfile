@@ -1,0 +1,22 @@
+# Caddy reverse proxy — automatic HTTPS (Let's Encrypt) when DOMAIN is a real
+# public hostname pointing to this server; falls back to localhost for smoke tests.
+#   DOMAIN=api.example.com  ACME_EMAIL=you@example.com  docker compose up -d
+{$DOMAIN:localhost} {
+	encode zstd gzip
+
+	reverse_proxy api:8000
+
+	header {
+		-Server
+		X-Content-Type-Options "nosniff"
+		X-Frame-Options "DENY"
+		Referrer-Policy "strict-origin-when-cross-origin"
+		Permissions-Policy "camera=(), microphone=(), geolocation=()"
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+	}
+
+	log {
+		output stdout
+		format console
+	}
+}

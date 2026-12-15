@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "title": "EPDK elektrik tarife tablosu — ÖRNEK veri seti",
+    "note": "Bu dosyadaki birim fiyatlar biçim ve içe aktarma testleri için hazırlanmış örnek değerlerdir; resmi tarife değildir. Güncel EPDK karar tabloları (epdk.gov.tr) yayımlandıkça aynı şema ile değiştirilip `python -m app.etl.epdk_importer --tariffs-file ...` komutuyla yüklenmelidir.",
+    "source_url": "https://www.epdk.gov.tr/Detay/Icerik/3-0-95/elektrik-fiyat-tarifeleri",
+    "currency": "kuruş/kWh (KDV hariç, örnek)",
+    "sample": true
+  },
+  "effective_from": "2026-10-01",
+  "source_url": "https://www.epdk.gov.tr/Detay/Icerik/3-0-95/elektrik-fiyat-tarifeleri",
+  "tariffs": [
+    {
+      "consumer_group": "residential",
+      "voltage_level": "low",
+      "time_type": "single",
+      "energy_kr_kwh": 2.45,
+      "distribution_kr_kwh": 1.35,
+      "total_kr_kwh": 3.80
+    },
+    {
+      "consumer_group": "residential",
+      "voltage_level": "low",
+      "time_type": "double",
+      "energy_kr_kwh": 2.62,
+      "distribution_kr_kwh": 1.35,
+      "total_kr_kwh": 3.97
+    },
+    {
+      "consumer_group": "commercial",
+      "voltage_level": "low",
+      "time_type": "single",
+      "energy_kr_kwh": 3.10,
+      "distribution_kr_kwh": 1.42,
+      "total_kr_kwh": 4.52
+    },
+    {
+      "consumer_group": "commercial",
+      "voltage_level": "low",
+      "time_type": "triple",
+      "energy_kr_kwh": 3.28,
+      "distribution_kr_kwh": 1.42,
+      "total_kr_kwh": 4.70
+    },
+    {
+      "consumer_group": "industrial",
+      "voltage_level": "medium",
+      "time_type": "double",
+      "energy_kr_kwh": 2.55,
+      "distribution_kr_kwh": 0.71,
+      "total_kr_kwh": 3.26
+    },
+    {
+      "consumer_group": "industrial",
+      "voltage_level": "medium",
+      "time_type": "triple",
+      "energy_kr_kwh": 2.61,
+      "distribution_kr_kwh": 0.71,
+      "total_kr_kwh": 3.32
+    },
+    {
+      "consumer_group": "agricultural",
+      "voltage_level": "low",
+      "time_type": "single",
+      "energy_kr_kwh": 2.05,
+      "distribution_kr_kwh": 1.28,
+      "total_kr_kwh": 3.33
+    },
+    {
+      "consumer_group": "street_lighting",
+      "voltage_level": "low",
+      "time_type": "single",
+      "energy_kr_kwh": 3.45,
+      "distribution_kr_kwh": 1.42,
+      "total_kr_kwh": 4.87
+    }
+  ]
+}

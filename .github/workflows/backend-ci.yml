@@ -1,0 +1,71 @@
+name: Backend CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-ci.yml"
+  pull_request:
+    paths:
+      - "backend/**"
+      - ".github/workflows/backend-ci.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: backend-ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Pytest + Alembic + Compose config
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: |
+            backend/requirements.txt
+            backend/requirements-dev.txt
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-dev.txt
+
+      - name: Lint (ruff)
+        run: python -m ruff check app tests scripts alembic
+
+      - name: Run test suite
+        run: python -m pytest
+
+      - name: Compile PostgreSQL DDL offline (Alembic)
+        run: python -m alembic upgrade head --sql > /dev/null
+
+      - name: Validate seed data (dry run)
+        run: python -m app.etl.seed_locations --dry-run
+
+      - name: Mock ETL smoke test (SQLite)
+        env:
+          DATABASE_URL: sqlite+aiosqlite:///./ci_smoke.db
+          APP_ENV: test
+          LOG_LEVEL: WARNING
+        run: |
+          python -m alembic upgrade head
+          python -m app.etl.seed_locations --quiet
+          python -m app.etl.jobs --mock --quiet --task all --days 1
+
+      - name: Validate docker compose file
+        run: docker compose config --quiet

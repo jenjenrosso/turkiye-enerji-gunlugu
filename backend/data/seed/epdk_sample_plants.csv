@@ -1,0 +1,14 @@
+Lisans No;Tesis Adı;Lisans Sahibi;EIC;İl;İlçe;Kaynak Türü;Lisans Gücü (MWm);Lisans Gücü (MWe);İşletmedeki Güç (MWm);İşletmedeki Güç (MWe);Hibrit;YEKDEM;Lisans Durumu
+EPDK-MOCK-1001;Karaburun Rüzgar Enerji Santrali;Ege Rüzgar Enerji A.Ş.;TR-MOCK-W-1001;İzmir;Karaburun;Rüzgar;150;150;120;120;Hayır;Evet;Aktif
+EPDK-MOCK-1002;Çeşme Rüzgar Enerji Santrali (RES);Ege Rüzgar Enerji A.Ş.;;İzmir;Çeşme;Rüzgar;90;90;90;90;Hayır;Evet;Aktif
+EPDK-MOCK-1003;Bandırma Rüzgar Enerji Santrali;Marmara Enerji Üretim A.Ş.;;Balıkesir;Bandırma;Rüzgar;140;140;100;100;Hayır;Hayır;Aktif
+EPDK-MOCK-1004;Ezine Rüzgar Santrali;Kuzeybatı Rüzgar A.Ş.;;Çanakkale;Ezine;Rüzgar;80;80;80;80;Hayır;Evet;Aktif
+EPDK-MOCK-1005;Karapınar Güneş Enerji Santrali;Anadolu Güneş Yatırımları A.Ş.;TR-MOCK-S-1005;Konya;Karapınar;Güneş;1350;1350;1000;1000;Hayır;Hayır;Aktif
+EPDK-MOCK-1009;Karatay Hibrit Güneş Santrali;Anadolu Güneş Yatırımları A.Ş.;;Konya;Karatay;Güneş;120;120;100;100;Evet;Hayır;Aktif
+EPDK-MOCK-1011;Atatürk Hidroelektrik Santrali;Güneydoğu Hidro Enerji A.Ş.;;Şanlıurfa;Bozova;Barajlı Hidroelektrik;2400;2400;2400;2400;Hayır;Hayır;Aktif
+EPDK-MOCK-1014;Gebze Doğalgaz Santrali;Marmara Enerji Üretim A.Ş.;;Kocaeli;Gebze;Doğalgaz;850;800;825;800;Hayır;Hayır;Aktif
+EPDK-MOCK-1017;Soma Termik Santrali A;Ege Termik Üretim A.Ş.;;Manisa;Soma;Linyit;510;510;510;510;Hayır;Hayır;Aktif
+EPDK-MOCK-1019;Kızıldere Jeotermal Santrali;Ege Jeotermal Enerji A.Ş.;;Denizli;Sarayköy;Jeotermal;260;260;260;260;Hayır;Hayır;Aktif
+EPDK-MOCK-1021;Bafra Biyokütle Enerji Santrali;Karadeniz Biyoenerji A.Ş.;;Samsun;Bafra;Biyokütle;30;30;25;25;Hayır;Evet;Aktif
+EPDK-MOCK-1022;Silivri Rüzgar Enerji Santrali;Trakya Elektrik Üretim A.Ş.;;İstanbul;Silivri;Rüzgar;60;60;45;45;Hayır;Evet;Aktif
+EPDK-MOCK-9001;Örnek Lisanssız Rüzgar Tesisi;Örnek Enerji A.Ş.;TR-MOCK-X-9999;Çanakkale;Ezine;Rüzgar;40;40;40;40;Hayır;Evet;Aktif

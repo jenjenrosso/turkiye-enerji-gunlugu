@@ -1,0 +1,7806 @@
+{
+  "metadata": {
+    "title": "Türkiye 973 ilçe referans verisi",
+    "source": "Il/ilce adlari ve id'leri: turkiyeapi.dev; ilce koordinatlari: open-admin-data/turkey-administrative-divisions (data/all-district.json)",
+    "source_urls": [
+      "https://turkiyeapi.dev/api/v1/provinces",
+      "https://raw.githubusercontent.com/open-admin-data/turkey-administrative-divisions/master/data/all-district.json"
+    ],
+    "attribution": "Il/ilce adlari ve id'leri: TurkiyeAPI (https://turkiyeapi.dev). Ilce koordinatlari: (c) 2026 jakkrapongt, open-admin-data/turkey-administrative-divisions (CC BY 4.0, https://github.com/open-admin-data/turkey-administrative-divisions). Degisiklikler: Merkez ilceleri il adiyla eslestirildi, is_priority_energy_zone eklendi.",
+    "licenses": {
+      "district_coordinates": "CC BY 4.0 (open-admin-data/turkey-administrative-divisions)",
+      "names_and_ids": "TurkiyeAPI public API"
+    },
+    "retrieved_at": "2026-12-15",
+    "coordinate_reference_system": "WGS84 (EPSG:4326)",
+    "record_count": 973,
+    "priority_energy_zone_count": 230,
+    "notes": "is_priority_energy_zone: ruzgar/GES/HES/jeotermal/termik acisindan enerji yogunlugu yuksek ilceler; 6 saatlik enerji odakli meteoroloji guncellemelerinde onceliklendirilir."
+  },
+  "districts": [
+    {
+      "id": 1104,
+      "province_id": 1,
+      "name": "Seyhan",
+      "lat": 36.917,
+      "lon": 35.232,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1219,
+      "province_id": 1,
+      "name": "Ceyhan",
+      "lat": 37.057,
+      "lon": 35.87,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1329,
+      "province_id": 1,
+      "name": "Feke",
+      "lat": 37.9,
+      "lon": 35.783,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1437,
+      "province_id": 1,
+      "name": "Karaisalı",
+      "lat": 37.301,
+      "lon": 35.184,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1443,
+      "province_id": 1,
+      "name": "Karataş",
+      "lat": 36.673,
+      "lon": 35.275,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1486,
+      "province_id": 1,
+      "name": "Kozan",
+      "lat": 37.534,
+      "lon": 35.736,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1580,
+      "province_id": 1,
+      "name": "Pozantı",
+      "lat": 37.49,
+      "lon": 34.959,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1588,
+      "province_id": 1,
+      "name": "Saimbeyli",
+      "lat": 37.938,
+      "lon": 36.106,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1687,
+      "province_id": 1,
+      "name": "Tufanbeyli",
+      "lat": 38.231,
+      "lon": 36.19,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1734,
+      "province_id": 1,
+      "name": "Yumurtalık",
+      "lat": 36.732,
+      "lon": 35.553,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1748,
+      "province_id": 1,
+      "name": "Yüreğir",
+      "lat": 36.888,
+      "lon": 35.482,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1757,
+      "province_id": 1,
+      "name": "Aladağ",
+      "lat": 37.534,
+      "lon": 35.309,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1806,
+      "province_id": 1,
+      "name": "İmamoğlu",
+      "lat": 37.316,
+      "lon": 35.61,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2032,
+      "province_id": 1,
+      "name": "Sarıçam",
+      "lat": 37.117,
+      "lon": 35.48,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2033,
+      "province_id": 1,
+      "name": "Çukurova",
+      "lat": 37.096,
+      "lon": 35.155,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1105,
+      "province_id": 2,
+      "name": "Merkez",
+      "lat": 37.708,
+      "lon": 38.274,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1182,
+      "province_id": 2,
+      "name": "Besni",
+      "lat": 37.603,
+      "lon": 37.883,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1246,
+      "province_id": 2,
+      "name": "Çelikhan",
+      "lat": 38.05,
+      "lon": 38.262,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1347,
+      "province_id": 2,
+      "name": "Gerger",
+      "lat": 38.015,
+      "lon": 38.967,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1354,
+      "province_id": 2,
+      "name": "Gölbaşı",
+      "lat": 37.754,
+      "lon": 37.585,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1425,
+      "province_id": 2,
+      "name": "Kahta",
+      "lat": 37.811,
+      "lon": 38.704,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1592,
+      "province_id": 2,
+      "name": "Samsat",
+      "lat": 37.577,
+      "lon": 38.478,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1985,
+      "province_id": 2,
+      "name": "Sincik",
+      "lat": 38.052,
+      "lon": 38.557,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1989,
+      "province_id": 2,
+      "name": "Tut",
+      "lat": 37.82,
+      "lon": 37.929,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1108,
+      "province_id": 3,
+      "name": "Merkez",
+      "lat": 38.766,
+      "lon": 30.607,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1200,
+      "province_id": 3,
+      "name": "Bolvadin",
+      "lat": 38.777,
+      "lon": 31.131,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1239,
+      "province_id": 3,
+      "name": "Çay",
+      "lat": 38.495,
+      "lon": 30.892,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1267,
+      "province_id": 3,
+      "name": "Dazkırı",
+      "lat": 37.928,
+      "lon": 29.799,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1281,
+      "province_id": 3,
+      "name": "Dinar",
+      "lat": 38.152,
+      "lon": 30.217,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1306,
+      "province_id": 3,
+      "name": "Emirdağ",
+      "lat": 39.007,
+      "lon": 31.334,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1404,
+      "province_id": 3,
+      "name": "İhsaniye",
+      "lat": 39.06,
+      "lon": 30.468,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1594,
+      "province_id": 3,
+      "name": "Sandıklı",
+      "lat": 38.472,
+      "lon": 30.167,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1626,
+      "province_id": 3,
+      "name": "Sinanpaşa",
+      "lat": 38.726,
+      "lon": 30.256,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1639,
+      "province_id": 3,
+      "name": "Sultandağı",
+      "lat": 38.625,
+      "lon": 31.397,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1664,
+      "province_id": 3,
+      "name": "Şuhut",
+      "lat": 38.43,
+      "lon": 30.557,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1771,
+      "province_id": 3,
+      "name": "Başmakçı",
+      "lat": 37.894,
+      "lon": 30.039,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1773,
+      "province_id": 3,
+      "name": "Bayat",
+      "lat": 38.998,
+      "lon": 30.925,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1809,
+      "province_id": 3,
+      "name": "İscehisar",
+      "lat": 38.936,
+      "lon": 30.758,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1906,
+      "province_id": 3,
+      "name": "Çobanlar",
+      "lat": 38.748,
+      "lon": 30.828,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1923,
+      "province_id": 3,
+      "name": "Evciler",
+      "lat": 38.064,
+      "lon": 29.902,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1944,
+      "province_id": 3,
+      "name": "Hocalar",
+      "lat": 38.597,
+      "lon": 29.983,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1961,
+      "province_id": 3,
+      "name": "Kızılören",
+      "lat": 38.263,
+      "lon": 30.188,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1111,
+      "province_id": 4,
+      "name": "Merkez",
+      "lat": 39.781,
+      "lon": 43.161,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1283,
+      "province_id": 4,
+      "name": "Diyadin",
+      "lat": 39.441,
+      "lon": 43.608,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1287,
+      "province_id": 4,
+      "name": "Doğubayazıt",
+      "lat": 39.591,
+      "lon": 44.118,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1301,
+      "province_id": 4,
+      "name": "Eleşkirt",
+      "lat": 39.813,
+      "lon": 42.601,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1379,
+      "province_id": 4,
+      "name": "Hamur",
+      "lat": 39.475,
+      "lon": 43.073,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1568,
+      "province_id": 4,
+      "name": "Patnos",
+      "lat": 39.182,
+      "lon": 42.919,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1667,
+      "province_id": 4,
+      "name": "Taşlıçay",
+      "lat": 39.613,
+      "lon": 43.408,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1691,
+      "province_id": 4,
+      "name": "Tutak",
+      "lat": 39.501,
+      "lon": 42.696,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1134,
+      "province_id": 5,
+      "name": "Merkez",
+      "lat": 40.65,
+      "lon": 35.798,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1363,
+      "province_id": 5,
+      "name": "Göynücek",
+      "lat": 40.378,
+      "lon": 35.546,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1368,
+      "province_id": 5,
+      "name": "Gümüşhacıköy",
+      "lat": 40.885,
+      "lon": 35.205,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1524,
+      "province_id": 5,
+      "name": "Merzifon",
+      "lat": 40.837,
+      "lon": 35.466,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1641,
+      "province_id": 5,
+      "name": "Suluova",
+      "lat": 40.784,
+      "lon": 35.701,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1668,
+      "province_id": 5,
+      "name": "Taşova",
+      "lat": 40.789,
+      "lon": 36.283,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1938,
+      "province_id": 5,
+      "name": "Hamamözü",
+      "lat": 40.793,
+      "lon": 35.074,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1130,
+      "province_id": 6,
+      "name": "Altındağ",
+      "lat": 39.988,
+      "lon": 32.979,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1157,
+      "province_id": 6,
+      "name": "Ayaş",
+      "lat": 40.04,
+      "lon": 32.251,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1167,
+      "province_id": 6,
+      "name": "Bala",
+      "lat": 39.464,
+      "lon": 33.149,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1187,
+      "province_id": 6,
+      "name": "Beypazarı",
+      "lat": 40.149,
+      "lon": 31.922,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1227,
+      "province_id": 6,
+      "name": "Çamlıdere",
+      "lat": 40.499,
+      "lon": 32.358,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1231,
+      "province_id": 6,
+      "name": "Çankaya",
+      "lat": 39.809,
+      "lon": 32.94,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1260,
+      "province_id": 6,
+      "name": "Çubuk",
+      "lat": 40.316,
+      "lon": 33.052,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1302,
+      "province_id": 6,
+      "name": "Elmadağ",
+      "lat": 39.877,
+      "lon": 33.21,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1365,
+      "province_id": 6,
+      "name": "Güdül",
+      "lat": 40.224,
+      "lon": 32.24,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1387,
+      "province_id": 6,
+      "name": "Haymana",
+      "lat": 39.299,
+      "lon": 32.564,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1427,
+      "province_id": 6,
+      "name": "Kalecik",
+      "lat": 40.184,
+      "lon": 33.45,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1473,
+      "province_id": 6,
+      "name": "Kızılcahamam",
+      "lat": 40.48,
+      "lon": 32.725,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1539,
+      "province_id": 6,
+      "name": "Nallıhan",
+      "lat": 40.189,
+      "lon": 31.3,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1578,
+      "province_id": 6,
+      "name": "Polatlı",
+      "lat": 39.429,
+      "lon": 32.172,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1658,
+      "province_id": 6,
+      "name": "Şereflikoçhisar",
+      "lat": 38.963,
+      "lon": 33.534,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1723,
+      "province_id": 6,
+      "name": "Yenimahalle",
+      "lat": 40.008,
+      "lon": 32.682,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1744,
+      "province_id": 6,
+      "name": "Gölbaşı",
+      "lat": 39.543,
+      "lon": 32.747,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1745,
+      "province_id": 6,
+      "name": "Keçiören",
+      "lat": 40.078,
+      "lon": 32.833,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1746,
+      "province_id": 6,
+      "name": "Mamak",
+      "lat": 39.909,
+      "lon": 33.022,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1747,
+      "province_id": 6,
+      "name": "Sincan",
+      "lat": 39.879,
+      "lon": 32.468,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1815,
+      "province_id": 6,
+      "name": "Kahramankazan",
+      "lat": 40.174,
+      "lon": 32.66,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1872,
+      "province_id": 6,
+      "name": "Akyurt",
+      "lat": 40.121,
+      "lon": 33.15,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1922,
+      "province_id": 6,
+      "name": "Etimesgut",
+      "lat": 39.861,
+      "lon": 32.594,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1924,
+      "province_id": 6,
+      "name": "Evren",
+      "lat": 39.041,
+      "lon": 33.773,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2034,
+      "province_id": 6,
+      "name": "Pursaklar",
+      "lat": 40.113,
+      "lon": 32.871,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1121,
+      "province_id": 7,
+      "name": "Akseki",
+      "lat": 37.077,
+      "lon": 31.819,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1126,
+      "province_id": 7,
+      "name": "Alanya",
+      "lat": 36.547,
+      "lon": 32.213,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1303,
+      "province_id": 7,
+      "name": "Elmalı",
+      "lat": 36.715,
+      "lon": 29.96,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1333,
+      "province_id": 7,
+      "name": "Finike",
+      "lat": 36.413,
+      "lon": 30.055,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1337,
+      "province_id": 7,
+      "name": "Gazipaşa",
+      "lat": 36.32,
+      "lon": 32.458,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1370,
+      "province_id": 7,
+      "name": "Gündoğmuş",
+      "lat": 36.872,
+      "lon": 32.104,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1451,
+      "province_id": 7,
+      "name": "Kaş",
+      "lat": 36.376,
+      "lon": 29.61,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1483,
+      "province_id": 7,
+      "name": "Korkuteli",
+      "lat": 37.077,
+      "lon": 30.181,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1492,
+      "province_id": 7,
+      "name": "Kumluca",
+      "lat": 36.514,
+      "lon": 30.276,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1512,
+      "province_id": 7,
+      "name": "Manavgat",
+      "lat": 37.05,
+      "lon": 31.347,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1616,
+      "province_id": 7,
+      "name": "Serik",
+      "lat": 37.095,
+      "lon": 31.05,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1811,
+      "province_id": 7,
+      "name": "Demre",
+      "lat": 36.281,
+      "lon": 29.945,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1946,
+      "province_id": 7,
+      "name": "İbradı",
+      "lat": 37.157,
+      "lon": 31.567,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1959,
+      "province_id": 7,
+      "name": "Kemer",
+      "lat": 36.567,
+      "lon": 30.487,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2035,
+      "province_id": 7,
+      "name": "Aksu",
+      "lat": 37.048,
+      "lon": 30.848,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2036,
+      "province_id": 7,
+      "name": "Döşemealtı",
+      "lat": 37.086,
+      "lon": 30.56,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2037,
+      "province_id": 7,
+      "name": "Kepez",
+      "lat": 37.022,
+      "lon": 30.714,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2038,
+      "province_id": 7,
+      "name": "Konyaaltı",
+      "lat": 36.82,
+      "lon": 30.442,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2039,
+      "province_id": 7,
+      "name": "Muratpaşa",
+      "lat": 36.889,
+      "lon": 30.753,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1145,
+      "province_id": 8,
+      "name": "Ardanuç",
+      "lat": 41.09,
+      "lon": 42.169,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1147,
+      "province_id": 8,
+      "name": "Arhavi",
+      "lat": 41.227,
+      "lon": 41.411,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1152,
+      "province_id": 8,
+      "name": "Merkez",
+      "lat": 41.154,
+      "lon": 41.78,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1202,
+      "province_id": 8,
+      "name": "Borçka",
+      "lat": 41.398,
+      "lon": 41.783,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1395,
+      "province_id": 8,
+      "name": "Hopa",
+      "lat": 41.387,
+      "lon": 41.471,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1653,
+      "province_id": 8,
+      "name": "Şavşat",
+      "lat": 41.301,
+      "lon": 42.384,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1736,
+      "province_id": 8,
+      "name": "Yusufeli",
+      "lat": 40.831,
+      "lon": 41.516,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1828,
+      "province_id": 8,
+      "name": "Murgul",
+      "lat": 41.206,
+      "lon": 41.58,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2105,
+      "province_id": 8,
+      "name": "Kemalpaşa",
+      "lat": 41.47,
+      "lon": 41.541,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1206,
+      "province_id": 9,
+      "name": "Bozdoğan",
+      "lat": 37.655,
+      "lon": 28.39,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1256,
+      "province_id": 9,
+      "name": "Çine",
+      "lat": 37.608,
+      "lon": 28.067,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1348,
+      "province_id": 9,
+      "name": "Germencik",
+      "lat": 37.901,
+      "lon": 27.549,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1435,
+      "province_id": 9,
+      "name": "Karacasu",
+      "lat": 37.691,
+      "lon": 28.674,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1479,
+      "province_id": 9,
+      "name": "Koçarlı",
+      "lat": 37.669,
+      "lon": 27.72,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1497,
+      "province_id": 9,
+      "name": "Kuşadası",
+      "lat": 37.788,
+      "lon": 27.318,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1498,
+      "province_id": 9,
+      "name": "Kuyucak",
+      "lat": 37.959,
+      "lon": 28.571,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1542,
+      "province_id": 9,
+      "name": "Nazilli",
+      "lat": 37.931,
+      "lon": 28.326,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1637,
+      "province_id": 9,
+      "name": "Söke",
+      "lat": 37.67,
+      "lon": 27.404,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1640,
+      "province_id": 9,
+      "name": "Sultanhisar",
+      "lat": 37.94,
+      "lon": 28.169,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1724,
+      "province_id": 9,
+      "name": "Yenipazar",
+      "lat": 37.777,
+      "lon": 28.201,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1781,
+      "province_id": 9,
+      "name": "Buharkent",
+      "lat": 37.989,
+      "lon": 28.704,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1807,
+      "province_id": 9,
+      "name": "İncirliova",
+      "lat": 37.891,
+      "lon": 27.723,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1957,
+      "province_id": 9,
+      "name": "Karpuzlu",
+      "lat": 37.575,
+      "lon": 27.821,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1968,
+      "province_id": 9,
+      "name": "Köşk",
+      "lat": 37.918,
+      "lon": 28.046,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2000,
+      "province_id": 9,
+      "name": "Didim",
+      "lat": 37.448,
+      "lon": 27.343,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2076,
+      "province_id": 9,
+      "name": "Efeler",
+      "lat": 37.861,
+      "lon": 27.888,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1161,
+      "province_id": 10,
+      "name": "Ayvalık",
+      "lat": 39.281,
+      "lon": 26.805,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1169,
+      "province_id": 10,
+      "name": "Balya",
+      "lat": 39.785,
+      "lon": 27.573,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1171,
+      "province_id": 10,
+      "name": "Bandırma",
+      "lat": 40.251,
+      "lon": 27.925,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1191,
+      "province_id": 10,
+      "name": "Bigadiç",
+      "lat": 39.413,
+      "lon": 28.258,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1216,
+      "province_id": 10,
+      "name": "Burhaniye",
+      "lat": 39.423,
+      "lon": 27.026,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1291,
+      "province_id": 10,
+      "name": "Dursunbey",
+      "lat": 39.539,
+      "lon": 28.622,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1294,
+      "province_id": 10,
+      "name": "Edremit",
+      "lat": 39.651,
+      "lon": 26.892,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1310,
+      "province_id": 10,
+      "name": "Erdek",
+      "lat": 40.452,
+      "lon": 27.885,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1360,
+      "province_id": 10,
+      "name": "Gönen",
+      "lat": 40.12,
+      "lon": 27.611,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1384,
+      "province_id": 10,
+      "name": "Havran",
+      "lat": 39.59,
+      "lon": 27.214,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1418,
+      "province_id": 10,
+      "name": "İvrindi",
+      "lat": 39.519,
+      "lon": 27.456,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1462,
+      "province_id": 10,
+      "name": "Kepsut",
+      "lat": 39.696,
+      "lon": 28.242,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1514,
+      "province_id": 10,
+      "name": "Manyas",
+      "lat": 40.057,
+      "lon": 27.942,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1608,
+      "province_id": 10,
+      "name": "Savaştepe",
+      "lat": 39.433,
+      "lon": 27.627,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1619,
+      "province_id": 10,
+      "name": "Sındırgı",
+      "lat": 39.218,
+      "lon": 28.309,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1644,
+      "province_id": 10,
+      "name": "Susurluk",
+      "lat": 39.953,
+      "lon": 28.15,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1824,
+      "province_id": 10,
+      "name": "Marmara",
+      "lat": 40.62,
+      "lon": 27.626,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1928,
+      "province_id": 10,
+      "name": "Gömeç",
+      "lat": 39.38,
+      "lon": 26.86,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2077,
+      "province_id": 10,
+      "name": "Altıeylül",
+      "lat": 39.555,
+      "lon": 27.868,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2078,
+      "province_id": 10,
+      "name": "Karesi",
+      "lat": 39.785,
+      "lon": 27.866,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1192,
+      "province_id": 11,
+      "name": "Merkez",
+      "lat": 40.139,
+      "lon": 29.937,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1210,
+      "province_id": 11,
+      "name": "Bozüyük",
+      "lat": 39.826,
+      "lon": 29.887,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1359,
+      "province_id": 11,
+      "name": "Gölpazarı",
+      "lat": 40.263,
+      "lon": 30.289,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1559,
+      "province_id": 11,
+      "name": "Osmaneli",
+      "lat": 40.401,
+      "lon": 29.977,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1571,
+      "province_id": 11,
+      "name": "Pazaryeri",
+      "lat": 40.014,
+      "lon": 29.884,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1636,
+      "province_id": 11,
+      "name": "Söğüt",
+      "lat": 40.0,
+      "lon": 30.194,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1857,
+      "province_id": 11,
+      "name": "Yenipazar",
+      "lat": 40.203,
+      "lon": 30.501,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1948,
+      "province_id": 11,
+      "name": "İnhisar",
+      "lat": 40.058,
+      "lon": 30.407,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1193,
+      "province_id": 12,
+      "name": "Merkez",
+      "lat": 38.929,
+      "lon": 40.531,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1344,
+      "province_id": 12,
+      "name": "Genç",
+      "lat": 38.68,
+      "lon": 40.603,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1446,
+      "province_id": 12,
+      "name": "Karlıova",
+      "lat": 39.235,
+      "lon": 40.956,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1475,
+      "province_id": 12,
+      "name": "Kiğı",
+      "lat": 39.272,
+      "lon": 40.286,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1633,
+      "province_id": 12,
+      "name": "Solhan",
+      "lat": 38.895,
+      "lon": 40.959,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1750,
+      "province_id": 12,
+      "name": "Adaklı",
+      "lat": 39.237,
+      "lon": 40.541,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1855,
+      "province_id": 12,
+      "name": "Yayladere",
+      "lat": 39.215,
+      "lon": 40.094,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1996,
+      "province_id": 12,
+      "name": "Yedisu",
+      "lat": 39.436,
+      "lon": 40.447,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1106,
+      "province_id": 13,
+      "name": "Adilcevaz",
+      "lat": 38.808,
+      "lon": 42.906,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1112,
+      "province_id": 13,
+      "name": "Ahlat",
+      "lat": 38.789,
+      "lon": 42.36,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1196,
+      "province_id": 13,
+      "name": "Merkez",
+      "lat": 38.337,
+      "lon": 42.15,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1394,
+      "province_id": 13,
+      "name": "Hizan",
+      "lat": 38.146,
+      "lon": 42.476,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1537,
+      "province_id": 13,
+      "name": "Mutki",
+      "lat": 38.419,
+      "lon": 41.809,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1669,
+      "province_id": 13,
+      "name": "Tatvan",
+      "lat": 38.49,
+      "lon": 42.48,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1798,
+      "province_id": 13,
+      "name": "Güroymak",
+      "lat": 38.608,
+      "lon": 42.078,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1199,
+      "province_id": 14,
+      "name": "Merkez",
+      "lat": 40.759,
+      "lon": 31.68,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1346,
+      "province_id": 14,
+      "name": "Gerede",
+      "lat": 40.693,
+      "lon": 32.321,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1364,
+      "province_id": 14,
+      "name": "Göynük",
+      "lat": 40.333,
+      "lon": 30.822,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1466,
+      "province_id": 14,
+      "name": "Kıbrıscık",
+      "lat": 40.472,
+      "lon": 31.871,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1522,
+      "province_id": 14,
+      "name": "Mengen",
+      "lat": 40.922,
+      "lon": 32.073,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1531,
+      "province_id": 14,
+      "name": "Mudurnu",
+      "lat": 40.5,
+      "lon": 31.227,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1610,
+      "province_id": 14,
+      "name": "Seben",
+      "lat": 40.448,
+      "lon": 31.595,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1916,
+      "province_id": 14,
+      "name": "Dörtdivan",
+      "lat": 40.591,
+      "lon": 32.0,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1997,
+      "province_id": 14,
+      "name": "Yeniçağa",
+      "lat": 40.799,
+      "lon": 32.027,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1109,
+      "province_id": 15,
+      "name": "Ağlasun",
+      "lat": 37.617,
+      "lon": 30.606,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1211,
+      "province_id": 15,
+      "name": "Bucak",
+      "lat": 37.402,
+      "lon": 30.548,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1215,
+      "province_id": 15,
+      "name": "Merkez",
+      "lat": 37.592,
+      "lon": 30.22,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1357,
+      "province_id": 15,
+      "name": "Gölhisar",
+      "lat": 37.085,
+      "lon": 29.542,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1672,
+      "province_id": 15,
+      "name": "Tefenni",
+      "lat": 37.269,
+      "lon": 29.769,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1728,
+      "province_id": 15,
+      "name": "Yeşilova",
+      "lat": 37.592,
+      "lon": 29.752,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1813,
+      "province_id": 15,
+      "name": "Karamanlı",
+      "lat": 37.378,
+      "lon": 29.88,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1816,
+      "province_id": 15,
+      "name": "Kemer",
+      "lat": 37.367,
+      "lon": 30.109,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1874,
+      "province_id": 15,
+      "name": "Altınyayla",
+      "lat": 36.95,
+      "lon": 29.497,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1899,
+      "province_id": 15,
+      "name": "Çavdır",
+      "lat": 37.141,
+      "lon": 29.713,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1903,
+      "province_id": 15,
+      "name": "Çeltikçi",
+      "lat": 37.534,
+      "lon": 30.444,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1343,
+      "province_id": 16,
+      "name": "Gemlik",
+      "lat": 40.446,
+      "lon": 29.18,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1411,
+      "province_id": 16,
+      "name": "İnegöl",
+      "lat": 40.026,
+      "lon": 29.528,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1420,
+      "province_id": 16,
+      "name": "İznik",
+      "lat": 40.483,
+      "lon": 29.689,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1434,
+      "province_id": 16,
+      "name": "Karacabey",
+      "lat": 40.232,
+      "lon": 28.391,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1457,
+      "province_id": 16,
+      "name": "Keles",
+      "lat": 39.9,
+      "lon": 29.246,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1530,
+      "province_id": 16,
+      "name": "Mudanya",
+      "lat": 40.33,
+      "lon": 28.774,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1535,
+      "province_id": 16,
+      "name": "Mustafakemalpaşa",
+      "lat": 39.967,
+      "lon": 28.53,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1553,
+      "province_id": 16,
+      "name": "Orhaneli",
+      "lat": 39.904,
+      "lon": 28.919,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1554,
+      "province_id": 16,
+      "name": "Orhangazi",
+      "lat": 40.45,
+      "lon": 29.373,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1725,
+      "province_id": 16,
+      "name": "Yenişehir",
+      "lat": 40.252,
+      "lon": 29.612,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1783,
+      "province_id": 16,
+      "name": "Büyükorhan",
+      "lat": 39.74,
+      "lon": 28.869,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1799,
+      "province_id": 16,
+      "name": "Harmancık",
+      "lat": 39.69,
+      "lon": 29.127,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1829,
+      "province_id": 16,
+      "name": "Nilüfer",
+      "lat": 40.175,
+      "lon": 28.813,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1832,
+      "province_id": 16,
+      "name": "Osmangazi",
+      "lat": 40.167,
+      "lon": 29.017,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1859,
+      "province_id": 16,
+      "name": "Yıldırım",
+      "lat": 40.169,
+      "lon": 29.136,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1935,
+      "province_id": 16,
+      "name": "Gürsu",
+      "lat": 40.265,
+      "lon": 29.211,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1960,
+      "province_id": 16,
+      "name": "Kestel",
+      "lat": 40.191,
+      "lon": 29.316,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1160,
+      "province_id": 17,
+      "name": "Ayvacık",
+      "lat": 39.57,
+      "lon": 26.375,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1180,
+      "province_id": 17,
+      "name": "Bayramiç",
+      "lat": 39.837,
+      "lon": 26.687,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1190,
+      "province_id": 17,
+      "name": "Biga",
+      "lat": 40.277,
+      "lon": 27.249,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1205,
+      "province_id": 17,
+      "name": "Bozcaada",
+      "lat": 39.819,
+      "lon": 26.037,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1229,
+      "province_id": 17,
+      "name": "Çan",
+      "lat": 40.005,
+      "lon": 26.973,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1230,
+      "province_id": 17,
+      "name": "Merkez",
+      "lat": 40.07,
+      "lon": 26.588,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1293,
+      "province_id": 17,
+      "name": "Eceabat",
+      "lat": 40.217,
+      "lon": 26.343,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1326,
+      "province_id": 17,
+      "name": "Ezine",
+      "lat": 39.798,
+      "lon": 26.294,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1340,
+      "province_id": 17,
+      "name": "Gelibolu",
+      "lat": 40.498,
+      "lon": 26.697,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1408,
+      "province_id": 17,
+      "name": "Gökçeada",
+      "lat": 40.17,
+      "lon": 25.836,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1503,
+      "province_id": 17,
+      "name": "Lapseki",
+      "lat": 40.27,
+      "lon": 26.776,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1722,
+      "province_id": 17,
+      "name": "Yenice",
+      "lat": 39.91,
+      "lon": 27.3,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1232,
+      "province_id": 18,
+      "name": "Merkez",
+      "lat": 40.562,
+      "lon": 33.836,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1248,
+      "province_id": 18,
+      "name": "Çerkeş",
+      "lat": 40.818,
+      "lon": 32.801,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1300,
+      "province_id": 18,
+      "name": "Eldivan",
+      "lat": 40.496,
+      "lon": 33.527,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1399,
+      "province_id": 18,
+      "name": "Ilgaz",
+      "lat": 40.926,
+      "lon": 33.59,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1494,
+      "province_id": 18,
+      "name": "Kurşunlu",
+      "lat": 40.812,
+      "lon": 33.306,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1555,
+      "province_id": 18,
+      "name": "Orta",
+      "lat": 40.617,
+      "lon": 33.109,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1649,
+      "province_id": 18,
+      "name": "Şabanözü",
+      "lat": 40.472,
+      "lon": 33.292,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1718,
+      "province_id": 18,
+      "name": "Yapraklı",
+      "lat": 40.717,
+      "lon": 33.882,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1765,
+      "province_id": 18,
+      "name": "Atkaracalar",
+      "lat": 40.842,
+      "lon": 33.085,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1817,
+      "province_id": 18,
+      "name": "Kızılırmak",
+      "lat": 40.371,
+      "lon": 33.996,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1885,
+      "province_id": 18,
+      "name": "Bayramören",
+      "lat": 40.996,
+      "lon": 33.179,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1963,
+      "province_id": 18,
+      "name": "Korgun",
+      "lat": 40.702,
+      "lon": 33.444,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1124,
+      "province_id": 19,
+      "name": "Alaca",
+      "lat": 40.165,
+      "lon": 34.909,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1177,
+      "province_id": 19,
+      "name": "Bayat",
+      "lat": 40.651,
+      "lon": 34.248,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1259,
+      "province_id": 19,
+      "name": "Merkez",
+      "lat": 40.508,
+      "lon": 34.829,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1414,
+      "province_id": 19,
+      "name": "İskilip",
+      "lat": 40.764,
+      "lon": 34.427,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1445,
+      "province_id": 19,
+      "name": "Kargı",
+      "lat": 41.149,
+      "lon": 34.506,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1520,
+      "province_id": 19,
+      "name": "Mecitözü",
+      "lat": 40.503,
+      "lon": 35.286,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1556,
+      "province_id": 19,
+      "name": "Ortaköy",
+      "lat": 40.291,
+      "lon": 35.241,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1558,
+      "province_id": 19,
+      "name": "Osmancık",
+      "lat": 41.05,
+      "lon": 34.791,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1642,
+      "province_id": 19,
+      "name": "Sungurlu",
+      "lat": 40.204,
+      "lon": 34.344,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1778,
+      "province_id": 19,
+      "name": "Boğazkale",
+      "lat": 40.035,
+      "lon": 34.537,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1850,
+      "province_id": 19,
+      "name": "Uğurludağ",
+      "lat": 40.483,
+      "lon": 34.407,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1911,
+      "province_id": 19,
+      "name": "Dodurga",
+      "lat": 40.825,
+      "lon": 34.767,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1972,
+      "province_id": 19,
+      "name": "Laçin",
+      "lat": 40.785,
+      "lon": 34.898,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1976,
+      "province_id": 19,
+      "name": "Oğuzlar",
+      "lat": 40.771,
+      "lon": 34.67,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1102,
+      "province_id": 20,
+      "name": "Acıpayam",
+      "lat": 37.335,
+      "lon": 29.387,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1214,
+      "province_id": 20,
+      "name": "Buldan",
+      "lat": 38.108,
+      "lon": 28.834,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1224,
+      "province_id": 20,
+      "name": "Çal",
+      "lat": 38.05,
+      "lon": 29.404,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1226,
+      "province_id": 20,
+      "name": "Çameli",
+      "lat": 37.027,
+      "lon": 29.241,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1233,
+      "province_id": 20,
+      "name": "Çardak",
+      "lat": 37.747,
+      "lon": 29.764,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1257,
+      "province_id": 20,
+      "name": "Çivril",
+      "lat": 38.232,
+      "lon": 29.847,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1371,
+      "province_id": 20,
+      "name": "Güney",
+      "lat": 38.153,
+      "lon": 29.067,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1426,
+      "province_id": 20,
+      "name": "Kale",
+      "lat": 37.423,
+      "lon": 28.781,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1597,
+      "province_id": 20,
+      "name": "Sarayköy",
+      "lat": 37.918,
+      "lon": 28.868,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1670,
+      "province_id": 20,
+      "name": "Tavas",
+      "lat": 37.46,
+      "lon": 29.055,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1769,
+      "province_id": 20,
+      "name": "Babadağ",
+      "lat": 37.802,
+      "lon": 28.857,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1774,
+      "province_id": 20,
+      "name": "Bekilli",
+      "lat": 38.248,
+      "lon": 29.411,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1803,
+      "province_id": 20,
+      "name": "Honaz",
+      "lat": 37.771,
+      "lon": 29.326,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1840,
+      "province_id": 20,
+      "name": "Serinhisar",
+      "lat": 37.597,
+      "lon": 29.326,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1871,
+      "province_id": 20,
+      "name": "Pamukkale",
+      "lat": 37.889,
+      "lon": 29.178,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1881,
+      "province_id": 20,
+      "name": "Baklan",
+      "lat": 38.009,
+      "lon": 29.588,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1888,
+      "province_id": 20,
+      "name": "Beyağaç",
+      "lat": 37.223,
+      "lon": 28.898,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1889,
+      "province_id": 20,
+      "name": "Bozkurt",
+      "lat": 37.827,
+      "lon": 29.541,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2079,
+      "province_id": 20,
+      "name": "Merkezefendi",
+      "lat": 37.792,
+      "lon": 29.016,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1195,
+      "province_id": 21,
+      "name": "Bismil",
+      "lat": 37.856,
+      "lon": 40.743,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1249,
+      "province_id": 21,
+      "name": "Çermik",
+      "lat": 38.045,
+      "lon": 39.404,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1253,
+      "province_id": 21,
+      "name": "Çınar",
+      "lat": 37.669,
+      "lon": 40.238,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1263,
+      "province_id": 21,
+      "name": "Çüngüş",
+      "lat": 38.225,
+      "lon": 39.341,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1278,
+      "province_id": 21,
+      "name": "Dicle",
+      "lat": 38.357,
+      "lon": 40.091,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1315,
+      "province_id": 21,
+      "name": "Ergani",
+      "lat": 38.093,
+      "lon": 39.777,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1381,
+      "province_id": 21,
+      "name": "Hani",
+      "lat": 38.425,
+      "lon": 40.377,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1389,
+      "province_id": 21,
+      "name": "Hazro",
+      "lat": 38.219,
+      "lon": 40.755,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1490,
+      "province_id": 21,
+      "name": "Kulp",
+      "lat": 38.473,
+      "lon": 41.092,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1504,
+      "province_id": 21,
+      "name": "Lice",
+      "lat": 38.469,
+      "lon": 40.664,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1624,
+      "province_id": 21,
+      "name": "Silvan",
+      "lat": 38.148,
+      "lon": 40.948,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1791,
+      "province_id": 21,
+      "name": "Eğil",
+      "lat": 38.2,
+      "lon": 40.106,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1962,
+      "province_id": 21,
+      "name": "Kocaköy",
+      "lat": 38.246,
+      "lon": 40.518,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2040,
+      "province_id": 21,
+      "name": "Bağlar",
+      "lat": 37.827,
+      "lon": 39.924,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2041,
+      "province_id": 21,
+      "name": "Kayapınar",
+      "lat": 37.991,
+      "lon": 39.996,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2042,
+      "province_id": 21,
+      "name": "Sur",
+      "lat": 38.037,
+      "lon": 40.385,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2043,
+      "province_id": 21,
+      "name": "Yenişehir",
+      "lat": 38.026,
+      "lon": 40.165,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1295,
+      "province_id": 22,
+      "name": "Merkez",
+      "lat": 41.644,
+      "lon": 26.626,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1307,
+      "province_id": 22,
+      "name": "Enez",
+      "lat": 40.693,
+      "lon": 26.198,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1385,
+      "province_id": 22,
+      "name": "Havsa",
+      "lat": 41.555,
+      "lon": 26.836,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1412,
+      "province_id": 22,
+      "name": "İpsala",
+      "lat": 40.917,
+      "lon": 26.413,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1464,
+      "province_id": 22,
+      "name": "Keşan",
+      "lat": 40.821,
+      "lon": 26.601,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1502,
+      "province_id": 22,
+      "name": "Lalapaşa",
+      "lat": 41.881,
+      "lon": 26.724,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1523,
+      "province_id": 22,
+      "name": "Meriç",
+      "lat": 41.181,
+      "lon": 26.421,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1705,
+      "province_id": 22,
+      "name": "Uzunköprü",
+      "lat": 41.236,
+      "lon": 26.765,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1988,
+      "province_id": 22,
+      "name": "Süloğlu",
+      "lat": 41.795,
+      "lon": 26.889,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1110,
+      "province_id": 23,
+      "name": "Ağın",
+      "lat": 38.938,
+      "lon": 38.673,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1173,
+      "province_id": 23,
+      "name": "Baskil",
+      "lat": 38.569,
+      "lon": 38.637,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1298,
+      "province_id": 23,
+      "name": "Merkez",
+      "lat": 38.665,
+      "lon": 39.223,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1438,
+      "province_id": 23,
+      "name": "Karakoçan",
+      "lat": 38.994,
+      "lon": 40.065,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1455,
+      "province_id": 23,
+      "name": "Keban",
+      "lat": 38.775,
+      "lon": 38.765,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1506,
+      "province_id": 23,
+      "name": "Maden",
+      "lat": 38.429,
+      "lon": 39.596,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1566,
+      "province_id": 23,
+      "name": "Palu",
+      "lat": 38.678,
+      "lon": 40.011,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1631,
+      "province_id": 23,
+      "name": "Sivrice",
+      "lat": 38.406,
+      "lon": 39.194,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1762,
+      "province_id": 23,
+      "name": "Arıcak",
+      "lat": 38.549,
+      "lon": 40.123,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1820,
+      "province_id": 23,
+      "name": "Kovancılar",
+      "lat": 38.758,
+      "lon": 39.796,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1873,
+      "province_id": 23,
+      "name": "Alacakaya",
+      "lat": 38.479,
+      "lon": 39.851,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1243,
+      "province_id": 24,
+      "name": "Çayırlı",
+      "lat": 39.865,
+      "lon": 39.881,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1318,
+      "province_id": 24,
+      "name": "Merkez",
+      "lat": 39.689,
+      "lon": 39.489,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1406,
+      "province_id": 24,
+      "name": "İliç",
+      "lat": 39.558,
+      "lon": 38.48,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1459,
+      "province_id": 24,
+      "name": "Kemah",
+      "lat": 39.595,
+      "lon": 39.047,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1460,
+      "province_id": 24,
+      "name": "Kemaliye",
+      "lat": 39.208,
+      "lon": 38.598,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1583,
+      "province_id": 24,
+      "name": "Refahiye",
+      "lat": 39.88,
+      "lon": 38.773,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1675,
+      "province_id": 24,
+      "name": "Tercan",
+      "lat": 39.724,
+      "lon": 40.332,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1853,
+      "province_id": 24,
+      "name": "Üzümlü",
+      "lat": 39.671,
+      "lon": 39.845,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1977,
+      "province_id": 24,
+      "name": "Otlukbeli",
+      "lat": 39.995,
+      "lon": 40.037,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1153,
+      "province_id": 25,
+      "name": "Aşkale",
+      "lat": 39.897,
+      "lon": 40.685,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1235,
+      "province_id": 25,
+      "name": "Çat",
+      "lat": 39.588,
+      "lon": 40.886,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1392,
+      "province_id": 25,
+      "name": "Hınıs",
+      "lat": 39.361,
+      "lon": 41.653,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1396,
+      "province_id": 25,
+      "name": "Horasan",
+      "lat": 40.052,
+      "lon": 42.198,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1416,
+      "province_id": 25,
+      "name": "İspir",
+      "lat": 40.515,
+      "lon": 40.993,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1444,
+      "province_id": 25,
+      "name": "Karayazı",
+      "lat": 39.642,
+      "lon": 42.14,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1540,
+      "province_id": 25,
+      "name": "Narman",
+      "lat": 40.296,
+      "lon": 41.898,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1550,
+      "province_id": 25,
+      "name": "Oltu",
+      "lat": 40.578,
+      "lon": 41.979,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1551,
+      "province_id": 25,
+      "name": "Olur",
+      "lat": 40.835,
+      "lon": 42.118,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1567,
+      "province_id": 25,
+      "name": "Pasinler",
+      "lat": 40.009,
+      "lon": 41.63,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1657,
+      "province_id": 25,
+      "name": "Şenkaya",
+      "lat": 40.604,
+      "lon": 42.371,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1674,
+      "province_id": 25,
+      "name": "Tekman",
+      "lat": 39.586,
+      "lon": 41.451,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1683,
+      "province_id": 25,
+      "name": "Tortum",
+      "lat": 40.373,
+      "lon": 41.454,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1812,
+      "province_id": 25,
+      "name": "Karaçoban",
+      "lat": 39.336,
+      "lon": 42.067,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1851,
+      "province_id": 25,
+      "name": "Uzundere",
+      "lat": 40.578,
+      "lon": 41.596,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1865,
+      "province_id": 25,
+      "name": "Pazaryolu",
+      "lat": 40.432,
+      "lon": 40.689,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1945,
+      "province_id": 25,
+      "name": "Aziziye",
+      "lat": 40.074,
+      "lon": 40.992,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1967,
+      "province_id": 25,
+      "name": "Köprüköy",
+      "lat": 39.924,
+      "lon": 41.917,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2044,
+      "province_id": 25,
+      "name": "Palandöken",
+      "lat": 39.863,
+      "lon": 41.34,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2045,
+      "province_id": 25,
+      "name": "Yakutiye",
+      "lat": 40.053,
+      "lon": 41.277,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1255,
+      "province_id": 26,
+      "name": "Çifteler",
+      "lat": 39.317,
+      "lon": 31.06,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1508,
+      "province_id": 26,
+      "name": "Mahmudiye",
+      "lat": 39.515,
+      "lon": 30.989,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1527,
+      "province_id": 26,
+      "name": "Mihalıççık",
+      "lat": 39.852,
+      "lon": 31.556,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1599,
+      "province_id": 26,
+      "name": "Sarıcakaya",
+      "lat": 40.054,
+      "lon": 30.694,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1618,
+      "province_id": 26,
+      "name": "Seyitgazi",
+      "lat": 39.354,
+      "lon": 30.583,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1632,
+      "province_id": 26,
+      "name": "Sivrihisar",
+      "lat": 39.392,
+      "lon": 31.462,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1759,
+      "province_id": 26,
+      "name": "Alpu",
+      "lat": 39.863,
+      "lon": 31.02,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1777,
+      "province_id": 26,
+      "name": "Beylikova",
+      "lat": 39.711,
+      "lon": 31.256,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1808,
+      "province_id": 26,
+      "name": "İnönü",
+      "lat": 39.763,
+      "lon": 30.118,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1934,
+      "province_id": 26,
+      "name": "Günyüzü",
+      "lat": 39.328,
+      "lon": 31.859,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1939,
+      "province_id": 26,
+      "name": "Han",
+      "lat": 39.181,
+      "lon": 30.793,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1973,
+      "province_id": 26,
+      "name": "Mihalgazi",
+      "lat": 40.024,
+      "lon": 30.544,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2046,
+      "province_id": 26,
+      "name": "Odunpazarı",
+      "lat": 39.649,
+      "lon": 30.641,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2047,
+      "province_id": 26,
+      "name": "Tepebaşı",
+      "lat": 39.821,
+      "lon": 30.568,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1139,
+      "province_id": 27,
+      "name": "Araban",
+      "lat": 37.438,
+      "lon": 37.763,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1415,
+      "province_id": 27,
+      "name": "İslahiye",
+      "lat": 36.994,
+      "lon": 36.716,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1546,
+      "province_id": 27,
+      "name": "Nizip",
+      "lat": 37.036,
+      "lon": 37.828,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1549,
+      "province_id": 27,
+      "name": "Oğuzeli",
+      "lat": 36.87,
+      "lon": 37.557,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1720,
+      "province_id": 27,
+      "name": "Yavuzeli",
+      "lat": 37.303,
+      "lon": 37.67,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1841,
+      "province_id": 27,
+      "name": "Şahinbey",
+      "lat": 36.925,
+      "lon": 37.265,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1844,
+      "province_id": 27,
+      "name": "Şehitkamil",
+      "lat": 37.166,
+      "lon": 37.304,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1956,
+      "province_id": 27,
+      "name": "Karkamış",
+      "lat": 36.85,
+      "lon": 37.91,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1974,
+      "province_id": 27,
+      "name": "Nurdağı",
+      "lat": 37.167,
+      "lon": 36.823,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1133,
+      "province_id": 28,
+      "name": "Alucra",
+      "lat": 40.389,
+      "lon": 38.851,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1212,
+      "province_id": 28,
+      "name": "Bulancak",
+      "lat": 40.716,
+      "lon": 38.144,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1272,
+      "province_id": 28,
+      "name": "Dereli",
+      "lat": 40.632,
+      "lon": 38.381,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1320,
+      "province_id": 28,
+      "name": "Espiye",
+      "lat": 40.83,
+      "lon": 38.73,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1324,
+      "province_id": 28,
+      "name": "Eynesil",
+      "lat": 41.016,
+      "lon": 39.129,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1352,
+      "province_id": 28,
+      "name": "Merkez",
+      "lat": 40.797,
+      "lon": 38.355,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1361,
+      "province_id": 28,
+      "name": "Görele",
+      "lat": 40.929,
+      "lon": 39.103,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1465,
+      "province_id": 28,
+      "name": "Keşap",
+      "lat": 40.833,
+      "lon": 38.557,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1654,
+      "province_id": 28,
+      "name": "Şebinkarahisar",
+      "lat": 40.331,
+      "lon": 38.418,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1678,
+      "province_id": 28,
+      "name": "Tirebolu",
+      "lat": 40.913,
+      "lon": 38.869,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1837,
+      "province_id": 28,
+      "name": "Piraziz",
+      "lat": 40.871,
+      "lon": 38.079,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1854,
+      "province_id": 28,
+      "name": "Yağlıdere",
+      "lat": 40.723,
+      "lon": 38.646,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1893,
+      "province_id": 28,
+      "name": "Çamoluk",
+      "lat": 40.137,
+      "lon": 38.721,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1894,
+      "province_id": 28,
+      "name": "Çanakçı",
+      "lat": 40.874,
+      "lon": 39.051,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1912,
+      "province_id": 28,
+      "name": "Doğankent",
+      "lat": 40.791,
+      "lon": 38.964,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1930,
+      "province_id": 28,
+      "name": "Güce",
+      "lat": 40.744,
+      "lon": 38.829,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1369,
+      "province_id": 29,
+      "name": "Merkez",
+      "lat": 40.491,
+      "lon": 39.649,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1458,
+      "province_id": 29,
+      "name": "Kelkit",
+      "lat": 40.07,
+      "lon": 39.44,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1660,
+      "province_id": 29,
+      "name": "Şiran",
+      "lat": 40.182,
+      "lon": 39.064,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1684,
+      "province_id": 29,
+      "name": "Torul",
+      "lat": 40.489,
+      "lon": 39.185,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1822,
+      "province_id": 29,
+      "name": "Köse",
+      "lat": 40.22,
+      "lon": 39.677,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1971,
+      "province_id": 29,
+      "name": "Kürtün",
+      "lat": 40.629,
+      "lon": 39.014,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1261,
+      "province_id": 30,
+      "name": "Çukurca",
+      "lat": 37.304,
+      "lon": 43.657,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1377,
+      "province_id": 30,
+      "name": "Merkez",
+      "lat": 37.581,
+      "lon": 43.693,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1656,
+      "province_id": 30,
+      "name": "Şemdinli",
+      "lat": 37.305,
+      "lon": 44.521,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1737,
+      "province_id": 30,
+      "name": "Yüksekova",
+      "lat": 37.501,
+      "lon": 44.267,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2107,
+      "province_id": 30,
+      "name": "Derecik",
+      "lat": 37.081,
+      "lon": 44.335,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1131,
+      "province_id": 31,
+      "name": "Altınözü",
+      "lat": 36.07,
+      "lon": 36.281,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1289,
+      "province_id": 31,
+      "name": "Dörtyol",
+      "lat": 36.857,
+      "lon": 36.291,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1382,
+      "province_id": 31,
+      "name": "Hassa",
+      "lat": 36.77,
+      "lon": 36.508,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1413,
+      "province_id": 31,
+      "name": "İskenderun",
+      "lat": 36.617,
+      "lon": 36.258,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1468,
+      "province_id": 31,
+      "name": "Kırıkhan",
+      "lat": 36.53,
+      "lon": 36.416,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1585,
+      "province_id": 31,
+      "name": "Reyhanlı",
+      "lat": 36.281,
+      "lon": 36.529,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1591,
+      "province_id": 31,
+      "name": "Samandağ",
+      "lat": 36.169,
+      "lon": 35.975,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1721,
+      "province_id": 31,
+      "name": "Yayladağı",
+      "lat": 35.967,
+      "lon": 36.067,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1792,
+      "province_id": 31,
+      "name": "Erzin",
+      "lat": 36.945,
+      "lon": 36.143,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1887,
+      "province_id": 31,
+      "name": "Belen",
+      "lat": 36.473,
+      "lon": 36.209,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1970,
+      "province_id": 31,
+      "name": "Kumlu",
+      "lat": 36.391,
+      "lon": 36.509,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2080,
+      "province_id": 31,
+      "name": "Antakya",
+      "lat": 36.296,
+      "lon": 36.181,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2081,
+      "province_id": 31,
+      "name": "Arsuz",
+      "lat": 36.402,
+      "lon": 35.963,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2082,
+      "province_id": 31,
+      "name": "Defne",
+      "lat": 36.137,
+      "lon": 36.138,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2083,
+      "province_id": 31,
+      "name": "Payas",
+      "lat": 36.746,
+      "lon": 36.284,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1154,
+      "province_id": 32,
+      "name": "Atabey",
+      "lat": 37.975,
+      "lon": 30.623,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1297,
+      "province_id": 32,
+      "name": "Eğirdir",
+      "lat": 37.82,
+      "lon": 30.87,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1341,
+      "province_id": 32,
+      "name": "Gelendost",
+      "lat": 38.086,
+      "lon": 31.018,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1401,
+      "province_id": 32,
+      "name": "Merkez",
+      "lat": 37.742,
+      "lon": 30.613,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1456,
+      "province_id": 32,
+      "name": "Keçiborlu",
+      "lat": 37.916,
+      "lon": 30.27,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1615,
+      "province_id": 32,
+      "name": "Senirkent",
+      "lat": 38.151,
+      "lon": 30.667,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1648,
+      "province_id": 32,
+      "name": "Sütçüler",
+      "lat": 37.527,
+      "lon": 31.101,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1651,
+      "province_id": 32,
+      "name": "Şarkikaraağaç",
+      "lat": 38.024,
+      "lon": 31.329,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1699,
+      "province_id": 32,
+      "name": "Uluborlu",
+      "lat": 38.093,
+      "lon": 30.44,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1717,
+      "province_id": 32,
+      "name": "Yalvaç",
+      "lat": 38.316,
+      "lon": 31.05,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1755,
+      "province_id": 32,
+      "name": "Aksu",
+      "lat": 37.716,
+      "lon": 31.194,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1929,
+      "province_id": 32,
+      "name": "Gönen",
+      "lat": 37.928,
+      "lon": 30.466,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2001,
+      "province_id": 32,
+      "name": "Yenişarbademli",
+      "lat": 37.772,
+      "lon": 31.364,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1135,
+      "province_id": 33,
+      "name": "Anamur",
+      "lat": 36.266,
+      "lon": 32.776,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1311,
+      "province_id": 33,
+      "name": "Erdemli",
+      "lat": 36.825,
+      "lon": 34.135,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1366,
+      "province_id": 33,
+      "name": "Gülnar",
+      "lat": 36.354,
+      "lon": 33.326,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1536,
+      "province_id": 33,
+      "name": "Mut",
+      "lat": 36.706,
+      "lon": 33.337,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1621,
+      "province_id": 33,
+      "name": "Silifke",
+      "lat": 36.588,
+      "lon": 33.919,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1665,
+      "province_id": 33,
+      "name": "Tarsus",
+      "lat": 37.079,
+      "lon": 34.869,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1766,
+      "province_id": 33,
+      "name": "Aydıncık",
+      "lat": 36.216,
+      "lon": 33.308,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1779,
+      "province_id": 33,
+      "name": "Bozyazı",
+      "lat": 36.254,
+      "lon": 33.048,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1892,
+      "province_id": 33,
+      "name": "Çamlıyayla",
+      "lat": 37.222,
+      "lon": 34.52,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2064,
+      "province_id": 33,
+      "name": "Akdeniz",
+      "lat": 36.891,
+      "lon": 34.698,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2065,
+      "province_id": 33,
+      "name": "Mezitli",
+      "lat": 36.829,
+      "lon": 34.413,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2066,
+      "province_id": 33,
+      "name": "Toroslar",
+      "lat": 37.025,
+      "lon": 34.412,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2067,
+      "province_id": 33,
+      "name": "Yenişehir",
+      "lat": 36.846,
+      "lon": 34.502,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1103,
+      "province_id": 34,
+      "name": "Adalar",
+      "lat": 40.876,
+      "lon": 29.091,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1166,
+      "province_id": 34,
+      "name": "Bakırköy",
+      "lat": 40.98,
+      "lon": 28.833,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1183,
+      "province_id": 34,
+      "name": "Beşiktaş",
+      "lat": 41.072,
+      "lon": 29.031,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1185,
+      "province_id": 34,
+      "name": "Beykoz",
+      "lat": 41.139,
+      "lon": 29.221,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1186,
+      "province_id": 34,
+      "name": "Beyoğlu",
+      "lat": 41.043,
+      "lon": 28.963,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1237,
+      "province_id": 34,
+      "name": "Çatalca",
+      "lat": 41.326,
+      "lon": 28.413,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1325,
+      "province_id": 34,
+      "name": "Eyüpsultan",
+      "lat": 41.165,
+      "lon": 28.882,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1327,
+      "province_id": 34,
+      "name": "Fatih",
+      "lat": 41.014,
+      "lon": 28.955,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1336,
+      "province_id": 34,
+      "name": "Gaziosmanpaşa",
+      "lat": 41.073,
+      "lon": 28.901,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1421,
+      "province_id": 34,
+      "name": "Kadıköy",
+      "lat": 40.981,
+      "lon": 29.065,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1449,
+      "province_id": 34,
+      "name": "Kartal",
+      "lat": 40.916,
+      "lon": 29.203,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1604,
+      "province_id": 34,
+      "name": "Sarıyer",
+      "lat": 41.172,
+      "lon": 29.006,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1622,
+      "province_id": 34,
+      "name": "Silivri",
+      "lat": 41.195,
+      "lon": 28.202,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1659,
+      "province_id": 34,
+      "name": "Şile",
+      "lat": 41.092,
+      "lon": 29.656,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1663,
+      "province_id": 34,
+      "name": "Şişli",
+      "lat": 41.061,
+      "lon": 28.984,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1708,
+      "province_id": 34,
+      "name": "Üsküdar",
+      "lat": 41.036,
+      "lon": 29.058,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1739,
+      "province_id": 34,
+      "name": "Zeytinburnu",
+      "lat": 41.006,
+      "lon": 28.909,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1782,
+      "province_id": 34,
+      "name": "Büyükçekmece",
+      "lat": 41.058,
+      "lon": 28.509,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1810,
+      "province_id": 34,
+      "name": "Kağıthane",
+      "lat": 41.083,
+      "lon": 28.984,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1823,
+      "province_id": 34,
+      "name": "Küçükçekmece",
+      "lat": 41.02,
+      "lon": 28.777,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1835,
+      "province_id": 34,
+      "name": "Pendik",
+      "lat": 40.956,
+      "lon": 29.356,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1852,
+      "province_id": 34,
+      "name": "Ümraniye",
+      "lat": 41.025,
+      "lon": 29.13,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1886,
+      "province_id": 34,
+      "name": "Bayrampaşa",
+      "lat": 41.052,
+      "lon": 28.898,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2003,
+      "province_id": 34,
+      "name": "Avcılar",
+      "lat": 41.036,
+      "lon": 28.717,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2004,
+      "province_id": 34,
+      "name": "Bağcılar",
+      "lat": 41.045,
+      "lon": 28.834,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2005,
+      "province_id": 34,
+      "name": "Bahçelievler",
+      "lat": 41.01,
+      "lon": 28.838,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2010,
+      "province_id": 34,
+      "name": "Güngören",
+      "lat": 41.02,
+      "lon": 28.875,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2012,
+      "province_id": 34,
+      "name": "Maltepe",
+      "lat": 40.944,
+      "lon": 29.16,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2014,
+      "province_id": 34,
+      "name": "Sultanbeyli",
+      "lat": 40.968,
+      "lon": 29.27,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2015,
+      "province_id": 34,
+      "name": "Tuzla",
+      "lat": 40.893,
+      "lon": 29.384,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2016,
+      "province_id": 34,
+      "name": "Esenler",
+      "lat": 41.063,
+      "lon": 28.87,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2048,
+      "province_id": 34,
+      "name": "Arnavutköy",
+      "lat": 41.224,
+      "lon": 28.691,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2049,
+      "province_id": 34,
+      "name": "Ataşehir",
+      "lat": 40.985,
+      "lon": 29.145,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2050,
+      "province_id": 34,
+      "name": "Başakşehir",
+      "lat": 41.104,
+      "lon": 28.757,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2051,
+      "province_id": 34,
+      "name": "Beylikdüzü",
+      "lat": 40.99,
+      "lon": 28.643,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2052,
+      "province_id": 34,
+      "name": "Çekmeköy",
+      "lat": 41.072,
+      "lon": 29.296,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2053,
+      "province_id": 34,
+      "name": "Esenyurt",
+      "lat": 41.049,
+      "lon": 28.658,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2054,
+      "province_id": 34,
+      "name": "Sancaktepe",
+      "lat": 40.999,
+      "lon": 29.226,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2055,
+      "province_id": 34,
+      "name": "Sultangazi",
+      "lat": 41.121,
+      "lon": 28.876,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1128,
+      "province_id": 35,
+      "name": "Aliağa",
+      "lat": 38.802,
+      "lon": 27.006,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1178,
+      "province_id": 35,
+      "name": "Bayındır",
+      "lat": 38.236,
+      "lon": 27.655,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1181,
+      "province_id": 35,
+      "name": "Bergama",
+      "lat": 39.133,
+      "lon": 27.183,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1203,
+      "province_id": 35,
+      "name": "Bornova",
+      "lat": 38.463,
+      "lon": 27.258,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1251,
+      "province_id": 35,
+      "name": "Çeşme",
+      "lat": 38.309,
+      "lon": 26.444,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1280,
+      "province_id": 35,
+      "name": "Dikili",
+      "lat": 39.078,
+      "lon": 26.95,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1334,
+      "province_id": 35,
+      "name": "Foça",
+      "lat": 38.676,
+      "lon": 26.856,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1432,
+      "province_id": 35,
+      "name": "Karaburun",
+      "lat": 38.559,
+      "lon": 26.471,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1448,
+      "province_id": 35,
+      "name": "Karşıyaka",
+      "lat": 38.502,
+      "lon": 27.114,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1461,
+      "province_id": 35,
+      "name": "Kemalpaşa",
+      "lat": 38.424,
+      "lon": 27.528,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1467,
+      "province_id": 35,
+      "name": "Kınık",
+      "lat": 39.048,
+      "lon": 27.374,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1477,
+      "province_id": 35,
+      "name": "Kiraz",
+      "lat": 38.229,
+      "lon": 28.321,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1521,
+      "province_id": 35,
+      "name": "Menemen",
+      "lat": 38.625,
+      "lon": 27.064,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1563,
+      "province_id": 35,
+      "name": "Ödemiş",
+      "lat": 38.192,
+      "lon": 27.994,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1611,
+      "province_id": 35,
+      "name": "Seferihisar",
+      "lat": 38.166,
+      "lon": 26.915,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1612,
+      "province_id": 35,
+      "name": "Selçuk",
+      "lat": 37.94,
+      "lon": 27.375,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1677,
+      "province_id": 35,
+      "name": "Tire",
+      "lat": 38.09,
+      "lon": 27.724,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1682,
+      "province_id": 35,
+      "name": "Torbalı",
+      "lat": 38.164,
+      "lon": 27.359,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1703,
+      "province_id": 35,
+      "name": "Urla",
+      "lat": 38.284,
+      "lon": 26.694,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1776,
+      "province_id": 35,
+      "name": "Beydağ",
+      "lat": 38.091,
+      "lon": 28.217,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1780,
+      "province_id": 35,
+      "name": "Buca",
+      "lat": 38.338,
+      "lon": 27.27,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1819,
+      "province_id": 35,
+      "name": "Konak",
+      "lat": 38.421,
+      "lon": 27.153,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1826,
+      "province_id": 35,
+      "name": "Menderes",
+      "lat": 38.149,
+      "lon": 27.156,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2006,
+      "province_id": 35,
+      "name": "Balçova",
+      "lat": 38.391,
+      "lon": 27.047,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2007,
+      "province_id": 35,
+      "name": "Çiğli",
+      "lat": 38.492,
+      "lon": 26.994,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2009,
+      "province_id": 35,
+      "name": "Gaziemir",
+      "lat": 38.315,
+      "lon": 27.138,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2013,
+      "province_id": 35,
+      "name": "Narlıdere",
+      "lat": 38.379,
+      "lon": 26.98,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2018,
+      "province_id": 35,
+      "name": "Güzelbahçe",
+      "lat": 38.338,
+      "lon": 26.889,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2056,
+      "province_id": 35,
+      "name": "Bayraklı",
+      "lat": 38.479,
+      "lon": 27.152,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2057,
+      "province_id": 35,
+      "name": "Karabağlar",
+      "lat": 38.35,
+      "lon": 27.066,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1149,
+      "province_id": 36,
+      "name": "Arpaçay",
+      "lat": 40.885,
+      "lon": 43.401,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1279,
+      "province_id": 36,
+      "name": "Digor",
+      "lat": 40.312,
+      "lon": 43.455,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1424,
+      "province_id": 36,
+      "name": "Kağızman",
+      "lat": 40.159,
+      "lon": 43.152,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1447,
+      "province_id": 36,
+      "name": "Merkez",
+      "lat": 40.58,
+      "lon": 43.265,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1601,
+      "province_id": 36,
+      "name": "Sarıkamış",
+      "lat": 40.195,
+      "lon": 42.534,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1614,
+      "province_id": 36,
+      "name": "Selim",
+      "lat": 40.498,
+      "lon": 42.732,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1645,
+      "province_id": 36,
+      "name": "Susuz",
+      "lat": 40.829,
+      "lon": 43.092,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1756,
+      "province_id": 36,
+      "name": "Akyaka",
+      "lat": 40.794,
+      "lon": 43.619,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1101,
+      "province_id": 37,
+      "name": "Abana",
+      "lat": 41.95,
+      "lon": 34.077,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1140,
+      "province_id": 37,
+      "name": "Araç",
+      "lat": 41.183,
+      "lon": 33.201,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1162,
+      "province_id": 37,
+      "name": "Azdavay",
+      "lat": 41.709,
+      "lon": 33.317,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1208,
+      "province_id": 37,
+      "name": "Bozkurt",
+      "lat": 41.873,
+      "lon": 34.017,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1221,
+      "province_id": 37,
+      "name": "Cide",
+      "lat": 41.877,
+      "lon": 33.058,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1238,
+      "province_id": 37,
+      "name": "Çatalzeytin",
+      "lat": 41.861,
+      "lon": 34.21,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1264,
+      "province_id": 37,
+      "name": "Daday",
+      "lat": 41.476,
+      "lon": 33.341,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1277,
+      "province_id": 37,
+      "name": "Devrekani",
+      "lat": 41.686,
+      "lon": 33.949,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1410,
+      "province_id": 37,
+      "name": "İnebolu",
+      "lat": 41.899,
+      "lon": 33.799,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1450,
+      "province_id": 37,
+      "name": "Merkez",
+      "lat": 41.305,
+      "lon": 33.867,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1499,
+      "province_id": 37,
+      "name": "Küre",
+      "lat": 41.799,
+      "lon": 33.699,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1666,
+      "province_id": 37,
+      "name": "Taşköprü",
+      "lat": 41.467,
+      "lon": 34.213,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1685,
+      "province_id": 37,
+      "name": "Tosya",
+      "lat": 41.011,
+      "lon": 34.072,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1805,
+      "province_id": 37,
+      "name": "İhsangazi",
+      "lat": 41.176,
+      "lon": 33.551,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1836,
+      "province_id": 37,
+      "name": "Pınarbaşı",
+      "lat": 41.63,
+      "lon": 33.052,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1845,
+      "province_id": 37,
+      "name": "Şenpazar",
+      "lat": 41.826,
+      "lon": 33.215,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1867,
+      "province_id": 37,
+      "name": "Ağlı",
+      "lat": 41.732,
+      "lon": 33.577,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1915,
+      "province_id": 37,
+      "name": "Doğanyurt",
+      "lat": 41.943,
+      "lon": 33.437,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1940,
+      "province_id": 37,
+      "name": "Hanönü",
+      "lat": 41.63,
+      "lon": 34.475,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1984,
+      "province_id": 37,
+      "name": "Seydiler",
+      "lat": 41.639,
+      "lon": 33.699,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1218,
+      "province_id": 38,
+      "name": "Bünyan",
+      "lat": 38.792,
+      "lon": 35.966,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1275,
+      "province_id": 38,
+      "name": "Develi",
+      "lat": 38.24,
+      "lon": 35.662,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1330,
+      "province_id": 38,
+      "name": "Felahiye",
+      "lat": 39.094,
+      "lon": 35.553,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1409,
+      "province_id": 38,
+      "name": "İncesu",
+      "lat": 38.626,
+      "lon": 35.202,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1576,
+      "province_id": 38,
+      "name": "Pınarbaşı",
+      "lat": 38.811,
+      "lon": 36.466,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1603,
+      "province_id": 38,
+      "name": "Sarıoğlan",
+      "lat": 39.14,
+      "lon": 35.93,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1605,
+      "province_id": 38,
+      "name": "Sarız",
+      "lat": 38.486,
+      "lon": 36.483,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1680,
+      "province_id": 38,
+      "name": "Tomarza",
+      "lat": 38.414,
+      "lon": 35.948,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1715,
+      "province_id": 38,
+      "name": "Yahyalı",
+      "lat": 37.966,
+      "lon": 35.44,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1727,
+      "province_id": 38,
+      "name": "Yeşilhisar",
+      "lat": 38.332,
+      "lon": 35.098,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1752,
+      "province_id": 38,
+      "name": "Akkışla",
+      "lat": 38.99,
+      "lon": 36.191,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1846,
+      "province_id": 38,
+      "name": "Talas",
+      "lat": 38.602,
+      "lon": 35.695,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1863,
+      "province_id": 38,
+      "name": "Kocasinan",
+      "lat": 38.893,
+      "lon": 35.359,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1864,
+      "province_id": 38,
+      "name": "Melikgazi",
+      "lat": 38.713,
+      "lon": 35.539,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1936,
+      "province_id": 38,
+      "name": "Hacılar",
+      "lat": 38.6,
+      "lon": 35.434,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1978,
+      "province_id": 38,
+      "name": "Özvatan",
+      "lat": 39.139,
+      "lon": 35.733,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1163,
+      "province_id": 39,
+      "name": "Babaeski",
+      "lat": 41.472,
+      "lon": 27.073,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1270,
+      "province_id": 39,
+      "name": "Demirköy",
+      "lat": 41.869,
+      "lon": 27.744,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1471,
+      "province_id": 39,
+      "name": "Merkez",
+      "lat": 41.807,
+      "lon": 27.282,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1480,
+      "province_id": 39,
+      "name": "Kofçaz",
+      "lat": 41.989,
+      "lon": 27.132,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1505,
+      "province_id": 39,
+      "name": "Lüleburgaz",
+      "lat": 41.397,
+      "lon": 27.406,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1572,
+      "province_id": 39,
+      "name": "Pehlivanköy",
+      "lat": 41.373,
+      "lon": 26.958,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1577,
+      "province_id": 39,
+      "name": "Pınarhisar",
+      "lat": 41.64,
+      "lon": 27.508,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1714,
+      "province_id": 39,
+      "name": "Vize",
+      "lat": 41.601,
+      "lon": 27.874,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1254,
+      "province_id": 40,
+      "name": "Çiçekdağı",
+      "lat": 39.589,
+      "lon": 34.373,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1429,
+      "province_id": 40,
+      "name": "Kaman",
+      "lat": 39.32,
+      "lon": 33.708,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1472,
+      "province_id": 40,
+      "name": "Merkez",
+      "lat": 39.161,
+      "lon": 34.047,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1529,
+      "province_id": 40,
+      "name": "Mucur",
+      "lat": 39.08,
+      "lon": 34.392,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1754,
+      "province_id": 40,
+      "name": "Akpınar",
+      "lat": 39.486,
+      "lon": 33.962,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1869,
+      "province_id": 40,
+      "name": "Akçakent",
+      "lat": 39.641,
+      "lon": 34.113,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1890,
+      "province_id": 40,
+      "name": "Boztepe",
+      "lat": 39.323,
+      "lon": 34.393,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1338,
+      "province_id": 41,
+      "name": "Gebze",
+      "lat": 40.905,
+      "lon": 29.584,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1355,
+      "province_id": 41,
+      "name": "Gölcük",
+      "lat": 40.656,
+      "lon": 29.795,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1430,
+      "province_id": 41,
+      "name": "Kandıra",
+      "lat": 41.044,
+      "lon": 30.069,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1440,
+      "province_id": 41,
+      "name": "Karamürsel",
+      "lat": 40.617,
+      "lon": 29.599,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1821,
+      "province_id": 41,
+      "name": "Körfez",
+      "lat": 40.887,
+      "lon": 29.776,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2030,
+      "province_id": 41,
+      "name": "Derince",
+      "lat": 40.878,
+      "lon": 29.889,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2058,
+      "province_id": 41,
+      "name": "Başiskele",
+      "lat": 40.617,
+      "lon": 29.957,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2059,
+      "province_id": 41,
+      "name": "Çayırova",
+      "lat": 40.843,
+      "lon": 29.396,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2060,
+      "province_id": 41,
+      "name": "Darıca",
+      "lat": 40.78,
+      "lon": 29.384,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2061,
+      "province_id": 41,
+      "name": "Dilovası",
+      "lat": 40.833,
+      "lon": 29.59,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2062,
+      "province_id": 41,
+      "name": "İzmit",
+      "lat": 40.853,
+      "lon": 30.084,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2063,
+      "province_id": 41,
+      "name": "Kartepe",
+      "lat": 40.674,
+      "lon": 30.082,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1122,
+      "province_id": 42,
+      "name": "Akşehir",
+      "lat": 38.359,
+      "lon": 31.493,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1188,
+      "province_id": 42,
+      "name": "Beyşehir",
+      "lat": 37.734,
+      "lon": 31.712,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1207,
+      "province_id": 42,
+      "name": "Bozkır",
+      "lat": 37.133,
+      "lon": 32.318,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1222,
+      "province_id": 42,
+      "name": "Cihanbeyli",
+      "lat": 38.704,
+      "lon": 32.996,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1262,
+      "province_id": 42,
+      "name": "Çumra",
+      "lat": 37.516,
+      "lon": 32.871,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1285,
+      "province_id": 42,
+      "name": "Doğanhisar",
+      "lat": 38.137,
+      "lon": 31.681,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1312,
+      "province_id": 42,
+      "name": "Ereğli",
+      "lat": 37.655,
+      "lon": 34.171,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1375,
+      "province_id": 42,
+      "name": "Hadim",
+      "lat": 36.927,
+      "lon": 32.343,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1400,
+      "province_id": 42,
+      "name": "Ilgın",
+      "lat": 38.288,
+      "lon": 31.876,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1422,
+      "province_id": 42,
+      "name": "Kadınhanı",
+      "lat": 38.471,
+      "lon": 32.189,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1441,
+      "province_id": 42,
+      "name": "Karapınar",
+      "lat": 37.735,
+      "lon": 33.537,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1491,
+      "province_id": 42,
+      "name": "Kulu",
+      "lat": 39.041,
+      "lon": 32.995,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1598,
+      "province_id": 42,
+      "name": "Sarayönü",
+      "lat": 38.485,
+      "lon": 32.475,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1617,
+      "province_id": 42,
+      "name": "Seydişehir",
+      "lat": 37.445,
+      "lon": 31.951,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1735,
+      "province_id": 42,
+      "name": "Yunak",
+      "lat": 38.767,
+      "lon": 31.854,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1753,
+      "province_id": 42,
+      "name": "Akören",
+      "lat": 37.415,
+      "lon": 32.326,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1760,
+      "province_id": 42,
+      "name": "Altınekin",
+      "lat": 38.32,
+      "lon": 32.9,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1789,
+      "province_id": 42,
+      "name": "Derebucak",
+      "lat": 37.424,
+      "lon": 31.538,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1804,
+      "province_id": 42,
+      "name": "Hüyük",
+      "lat": 37.939,
+      "lon": 31.622,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1814,
+      "province_id": 42,
+      "name": "Karatay",
+      "lat": 37.956,
+      "lon": 33.012,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1827,
+      "province_id": 42,
+      "name": "Meram",
+      "lat": 37.677,
+      "lon": 32.331,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1839,
+      "province_id": 42,
+      "name": "Selçuklu",
+      "lat": 38.1,
+      "lon": 32.593,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1848,
+      "province_id": 42,
+      "name": "Taşkent",
+      "lat": 36.865,
+      "lon": 32.631,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1868,
+      "province_id": 42,
+      "name": "Ahırlı",
+      "lat": 37.241,
+      "lon": 32.09,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1902,
+      "province_id": 42,
+      "name": "Çeltik",
+      "lat": 39.011,
+      "lon": 31.841,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1907,
+      "province_id": 42,
+      "name": "Derbent",
+      "lat": 37.978,
+      "lon": 31.983,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1920,
+      "province_id": 42,
+      "name": "Emirgazi",
+      "lat": 37.958,
+      "lon": 33.746,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1933,
+      "province_id": 42,
+      "name": "Güneysınır",
+      "lat": 37.195,
+      "lon": 32.697,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1937,
+      "province_id": 42,
+      "name": "Halkapınar",
+      "lat": 37.366,
+      "lon": 34.276,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1990,
+      "province_id": 42,
+      "name": "Tuzlukçu",
+      "lat": 38.502,
+      "lon": 31.671,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1994,
+      "province_id": 42,
+      "name": "Yalıhüyük",
+      "lat": 37.319,
+      "lon": 32.078,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1132,
+      "province_id": 43,
+      "name": "Altıntaş",
+      "lat": 39.056,
+      "lon": 30.05,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1288,
+      "province_id": 43,
+      "name": "Domaniç",
+      "lat": 39.769,
+      "lon": 29.563,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1304,
+      "province_id": 43,
+      "name": "Emet",
+      "lat": 39.345,
+      "lon": 29.34,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1339,
+      "province_id": 43,
+      "name": "Gediz",
+      "lat": 38.986,
+      "lon": 29.518,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1500,
+      "province_id": 43,
+      "name": "Merkez",
+      "lat": 39.42,
+      "lon": 30.071,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1625,
+      "province_id": 43,
+      "name": "Simav",
+      "lat": 39.193,
+      "lon": 28.863,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1671,
+      "province_id": 43,
+      "name": "Tavşanlı",
+      "lat": 39.565,
+      "lon": 29.358,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1764,
+      "province_id": 43,
+      "name": "Aslanapa",
+      "lat": 39.19,
+      "lon": 29.89,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1790,
+      "province_id": 43,
+      "name": "Dumlupınar",
+      "lat": 38.897,
+      "lon": 30.052,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1802,
+      "province_id": 43,
+      "name": "Hisarcık",
+      "lat": 39.202,
+      "lon": 29.232,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1843,
+      "province_id": 43,
+      "name": "Şaphane",
+      "lat": 38.971,
+      "lon": 29.221,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1898,
+      "province_id": 43,
+      "name": "Çavdarhisar",
+      "lat": 39.242,
+      "lon": 29.651,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1979,
+      "province_id": 43,
+      "name": "Pazarlar",
+      "lat": 38.957,
+      "lon": 29.11,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1114,
+      "province_id": 44,
+      "name": "Akçadağ",
+      "lat": 38.371,
+      "lon": 37.861,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1143,
+      "province_id": 44,
+      "name": "Arapgir",
+      "lat": 38.95,
+      "lon": 38.491,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1148,
+      "province_id": 44,
+      "name": "Arguvan",
+      "lat": 38.862,
+      "lon": 38.276,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1265,
+      "province_id": 44,
+      "name": "Darende",
+      "lat": 38.56,
+      "lon": 37.613,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1286,
+      "province_id": 44,
+      "name": "Doğanşehir",
+      "lat": 38.07,
+      "lon": 37.857,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1390,
+      "province_id": 44,
+      "name": "Hekimhan",
+      "lat": 38.834,
+      "lon": 37.953,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1582,
+      "province_id": 44,
+      "name": "Pütürge",
+      "lat": 38.176,
+      "lon": 38.861,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1729,
+      "province_id": 44,
+      "name": "Yeşilyurt",
+      "lat": 38.311,
+      "lon": 38.197,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1772,
+      "province_id": 44,
+      "name": "Battalgazi",
+      "lat": 38.321,
+      "lon": 38.514,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1914,
+      "province_id": 44,
+      "name": "Doğanyol",
+      "lat": 38.281,
+      "lon": 39.047,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1953,
+      "province_id": 44,
+      "name": "Kale",
+      "lat": 38.365,
+      "lon": 38.774,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1969,
+      "province_id": 44,
+      "name": "Kuluncak",
+      "lat": 38.846,
+      "lon": 37.65,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1995,
+      "province_id": 44,
+      "name": "Yazıhan",
+      "lat": 38.599,
+      "lon": 38.138,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1118,
+      "province_id": 45,
+      "name": "Akhisar",
+      "lat": 38.981,
+      "lon": 27.823,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1127,
+      "province_id": 45,
+      "name": "Alaşehir",
+      "lat": 38.328,
+      "lon": 28.465,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1269,
+      "province_id": 45,
+      "name": "Demirci",
+      "lat": 38.96,
+      "lon": 28.673,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1362,
+      "province_id": 45,
+      "name": "Gördes",
+      "lat": 38.946,
+      "lon": 28.288,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1470,
+      "province_id": 45,
+      "name": "Kırkağaç",
+      "lat": 39.187,
+      "lon": 27.855,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1489,
+      "province_id": 45,
+      "name": "Kula",
+      "lat": 38.554,
+      "lon": 28.625,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1590,
+      "province_id": 45,
+      "name": "Salihli",
+      "lat": 38.556,
+      "lon": 28.226,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1600,
+      "province_id": 45,
+      "name": "Sarıgöl",
+      "lat": 38.223,
+      "lon": 28.724,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1606,
+      "province_id": 45,
+      "name": "Saruhanlı",
+      "lat": 38.798,
+      "lon": 27.618,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1613,
+      "province_id": 45,
+      "name": "Selendi",
+      "lat": 38.804,
+      "lon": 28.887,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1634,
+      "province_id": 45,
+      "name": "Soma",
+      "lat": 39.219,
+      "lon": 27.635,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1689,
+      "province_id": 45,
+      "name": "Turgutlu",
+      "lat": 38.476,
+      "lon": 27.748,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1751,
+      "province_id": 45,
+      "name": "Ahmetli",
+      "lat": 38.526,
+      "lon": 27.925,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1793,
+      "province_id": 45,
+      "name": "Gölmarmara",
+      "lat": 38.694,
+      "lon": 27.966,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1965,
+      "province_id": 45,
+      "name": "Köprübaşı",
+      "lat": 38.766,
+      "lon": 28.407,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2086,
+      "province_id": 45,
+      "name": "Şehzadeler",
+      "lat": 38.649,
+      "lon": 27.527,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2087,
+      "province_id": 45,
+      "name": "Yunusemre",
+      "lat": 38.734,
+      "lon": 27.28,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1107,
+      "province_id": 46,
+      "name": "Afşin",
+      "lat": 38.356,
+      "lon": 36.869,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1136,
+      "province_id": 46,
+      "name": "Andırın",
+      "lat": 37.593,
+      "lon": 36.391,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1299,
+      "province_id": 46,
+      "name": "Elbistan",
+      "lat": 38.324,
+      "lon": 37.349,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1353,
+      "province_id": 46,
+      "name": "Göksun",
+      "lat": 38.101,
+      "lon": 36.664,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1570,
+      "province_id": 46,
+      "name": "Pazarcık",
+      "lat": 37.431,
+      "lon": 37.351,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1694,
+      "province_id": 46,
+      "name": "Türkoğlu",
+      "lat": 37.349,
+      "lon": 36.842,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1785,
+      "province_id": 46,
+      "name": "Çağlayancerit",
+      "lat": 37.738,
+      "lon": 37.31,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1919,
+      "province_id": 46,
+      "name": "Ekinözü",
+      "lat": 37.975,
+      "lon": 37.116,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1975,
+      "province_id": 46,
+      "name": "Nurhak",
+      "lat": 37.954,
+      "lon": 37.432,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2084,
+      "province_id": 46,
+      "name": "Dulkadiroğlu",
+      "lat": 37.588,
+      "lon": 37.081,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2085,
+      "province_id": 46,
+      "name": "Onikişubat",
+      "lat": 37.68,
+      "lon": 36.729,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1273,
+      "province_id": 47,
+      "name": "Derik",
+      "lat": 37.319,
+      "lon": 40.168,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1474,
+      "province_id": 47,
+      "name": "Kızıltepe",
+      "lat": 37.118,
+      "lon": 40.49,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1519,
+      "province_id": 47,
+      "name": "Mazıdağı",
+      "lat": 37.45,
+      "lon": 40.415,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1526,
+      "province_id": 47,
+      "name": "Midyat",
+      "lat": 37.357,
+      "lon": 41.377,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1547,
+      "province_id": 47,
+      "name": "Nusaybin",
+      "lat": 37.197,
+      "lon": 41.502,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1564,
+      "province_id": 47,
+      "name": "Ömerli",
+      "lat": 37.374,
+      "lon": 41.015,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1609,
+      "province_id": 47,
+      "name": "Savur",
+      "lat": 37.589,
+      "lon": 40.86,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1787,
+      "province_id": 47,
+      "name": "Dargeçit",
+      "lat": 37.539,
+      "lon": 41.712,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2002,
+      "province_id": 47,
+      "name": "Yeşilli",
+      "lat": 37.322,
+      "lon": 40.851,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2088,
+      "province_id": 47,
+      "name": "Artuklu",
+      "lat": 37.33,
+      "lon": 40.68,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1197,
+      "province_id": 48,
+      "name": "Bodrum",
+      "lat": 37.065,
+      "lon": 27.492,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1266,
+      "province_id": 48,
+      "name": "Datça",
+      "lat": 36.731,
+      "lon": 27.556,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1331,
+      "province_id": 48,
+      "name": "Fethiye",
+      "lat": 36.652,
+      "lon": 29.206,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1488,
+      "province_id": 48,
+      "name": "Köyceğiz",
+      "lat": 36.988,
+      "lon": 28.748,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1517,
+      "province_id": 48,
+      "name": "Marmaris",
+      "lat": 36.79,
+      "lon": 28.191,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1528,
+      "province_id": 48,
+      "name": "Milas",
+      "lat": 37.269,
+      "lon": 27.774,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1695,
+      "province_id": 48,
+      "name": "Ula",
+      "lat": 37.075,
+      "lon": 28.443,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1719,
+      "province_id": 48,
+      "name": "Yatağan",
+      "lat": 37.355,
+      "lon": 28.138,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1742,
+      "province_id": 48,
+      "name": "Dalaman",
+      "lat": 36.818,
+      "lon": 28.895,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1831,
+      "province_id": 48,
+      "name": "Ortaca",
+      "lat": 36.8,
+      "lon": 28.713,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1958,
+      "province_id": 48,
+      "name": "Kavaklıdere",
+      "lat": 37.451,
+      "lon": 28.4,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2089,
+      "province_id": 48,
+      "name": "Menteşe",
+      "lat": 37.247,
+      "lon": 28.452,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2090,
+      "province_id": 48,
+      "name": "Seydikemer",
+      "lat": 36.646,
+      "lon": 29.516,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1213,
+      "province_id": 49,
+      "name": "Bulanık",
+      "lat": 39.083,
+      "lon": 42.147,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1510,
+      "province_id": 49,
+      "name": "Malazgirt",
+      "lat": 39.2,
+      "lon": 42.51,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1534,
+      "province_id": 49,
+      "name": "Merkez",
+      "lat": 38.777,
+      "lon": 41.422,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1711,
+      "province_id": 49,
+      "name": "Varto",
+      "lat": 39.205,
+      "lon": 41.389,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1801,
+      "province_id": 49,
+      "name": "Hasköy",
+      "lat": 38.656,
+      "lon": 41.738,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1964,
+      "province_id": 49,
+      "name": "Korkut",
+      "lat": 38.762,
+      "lon": 41.904,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1155,
+      "province_id": 50,
+      "name": "Avanos",
+      "lat": 38.872,
+      "lon": 34.848,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1274,
+      "province_id": 50,
+      "name": "Derinkuyu",
+      "lat": 38.417,
+      "lon": 34.716,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1367,
+      "province_id": 50,
+      "name": "Gülşehir",
+      "lat": 38.747,
+      "lon": 34.488,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1374,
+      "province_id": 50,
+      "name": "Hacıbektaş",
+      "lat": 39.009,
+      "lon": 34.648,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1485,
+      "province_id": 50,
+      "name": "Kozaklı",
+      "lat": 39.236,
+      "lon": 34.81,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1543,
+      "province_id": 50,
+      "name": "Merkez",
+      "lat": 38.573,
+      "lon": 34.719,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1707,
+      "province_id": 50,
+      "name": "Ürgüp",
+      "lat": 38.589,
+      "lon": 34.954,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1749,
+      "province_id": 50,
+      "name": "Acıgöl",
+      "lat": 38.524,
+      "lon": 34.524,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1201,
+      "province_id": 51,
+      "name": "Bor",
+      "lat": 37.853,
+      "lon": 34.559,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1225,
+      "province_id": 51,
+      "name": "Çamardı",
+      "lat": 37.852,
+      "lon": 35.086,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1544,
+      "province_id": 51,
+      "name": "Merkez",
+      "lat": 38.108,
+      "lon": 34.915,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1700,
+      "province_id": 51,
+      "name": "Ulukışla",
+      "lat": 37.526,
+      "lon": 34.591,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1876,
+      "province_id": 51,
+      "name": "Altunhisar",
+      "lat": 38.041,
+      "lon": 34.302,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1904,
+      "province_id": 51,
+      "name": "Çiftlik",
+      "lat": 38.176,
+      "lon": 34.452,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1119,
+      "province_id": 52,
+      "name": "Akkuş",
+      "lat": 40.812,
+      "lon": 36.973,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1158,
+      "province_id": 52,
+      "name": "Aybastı",
+      "lat": 40.643,
+      "lon": 37.379,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1328,
+      "province_id": 52,
+      "name": "Fatsa",
+      "lat": 40.964,
+      "lon": 37.503,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1358,
+      "province_id": 52,
+      "name": "Gölköy",
+      "lat": 40.652,
+      "lon": 37.58,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1482,
+      "province_id": 52,
+      "name": "Korgan",
+      "lat": 40.74,
+      "lon": 37.275,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1493,
+      "province_id": 52,
+      "name": "Kumru",
+      "lat": 40.841,
+      "lon": 37.249,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1525,
+      "province_id": 52,
+      "name": "Mesudiye",
+      "lat": 40.526,
+      "lon": 37.825,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1573,
+      "province_id": 52,
+      "name": "Perşembe",
+      "lat": 41.032,
+      "lon": 37.716,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1696,
+      "province_id": 52,
+      "name": "Ulubey",
+      "lat": 40.807,
+      "lon": 37.748,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1706,
+      "province_id": 52,
+      "name": "Ünye",
+      "lat": 41.012,
+      "lon": 37.258,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1795,
+      "province_id": 52,
+      "name": "Gülyalı",
+      "lat": 40.934,
+      "lon": 38.07,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1797,
+      "province_id": 52,
+      "name": "Gürgentepe",
+      "lat": 40.828,
+      "lon": 37.567,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1891,
+      "province_id": 52,
+      "name": "Çamaş",
+      "lat": 40.896,
+      "lon": 37.543,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1897,
+      "province_id": 52,
+      "name": "Çatalpınar",
+      "lat": 40.85,
+      "lon": 37.462,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1900,
+      "province_id": 52,
+      "name": "Çaybaşı",
+      "lat": 40.969,
+      "lon": 37.048,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1947,
+      "province_id": 52,
+      "name": "İkizce",
+      "lat": 41.009,
+      "lon": 37.01,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1950,
+      "province_id": 52,
+      "name": "Kabadüz",
+      "lat": 40.734,
+      "lon": 37.924,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1951,
+      "province_id": 52,
+      "name": "Kabataş",
+      "lat": 40.752,
+      "lon": 37.429,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2103,
+      "province_id": 52,
+      "name": "Altınordu",
+      "lat": 40.891,
+      "lon": 37.968,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1146,
+      "province_id": 53,
+      "name": "Ardeşen",
+      "lat": 41.103,
+      "lon": 41.138,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1228,
+      "province_id": 53,
+      "name": "Çamlıhemşin",
+      "lat": 40.92,
+      "lon": 41.063,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1241,
+      "province_id": 53,
+      "name": "Çayeli",
+      "lat": 40.962,
+      "lon": 40.774,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1332,
+      "province_id": 53,
+      "name": "Fındıklı",
+      "lat": 41.177,
+      "lon": 41.26,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1405,
+      "province_id": 53,
+      "name": "İkizdere",
+      "lat": 40.679,
+      "lon": 40.658,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1428,
+      "province_id": 53,
+      "name": "Kalkandere",
+      "lat": 40.896,
+      "lon": 40.471,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1569,
+      "province_id": 53,
+      "name": "Pazar",
+      "lat": 41.131,
+      "lon": 40.891,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1586,
+      "province_id": 53,
+      "name": "Merkez",
+      "lat": 40.95,
+      "lon": 40.527,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1796,
+      "province_id": 53,
+      "name": "Güneysu",
+      "lat": 40.941,
+      "lon": 40.654,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1908,
+      "province_id": 53,
+      "name": "Derepazarı",
+      "lat": 41.0,
+      "lon": 40.426,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1943,
+      "province_id": 53,
+      "name": "Hemşin",
+      "lat": 40.981,
+      "lon": 40.877,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1949,
+      "province_id": 53,
+      "name": "İyidere",
+      "lat": 40.994,
+      "lon": 40.365,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1123,
+      "province_id": 54,
+      "name": "Akyazı",
+      "lat": 40.663,
+      "lon": 30.678,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1351,
+      "province_id": 54,
+      "name": "Geyve",
+      "lat": 40.5,
+      "lon": 30.362,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1391,
+      "province_id": 54,
+      "name": "Hendek",
+      "lat": 40.791,
+      "lon": 30.715,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1442,
+      "province_id": 54,
+      "name": "Karasu",
+      "lat": 41.041,
+      "lon": 30.693,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1453,
+      "province_id": 54,
+      "name": "Kaynarca",
+      "lat": 41.066,
+      "lon": 30.366,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1595,
+      "province_id": 54,
+      "name": "Sapanca",
+      "lat": 40.665,
+      "lon": 30.247,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1818,
+      "province_id": 54,
+      "name": "Kocaali",
+      "lat": 40.993,
+      "lon": 30.866,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1833,
+      "province_id": 54,
+      "name": "Pamukova",
+      "lat": 40.523,
+      "lon": 30.128,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1847,
+      "province_id": 54,
+      "name": "Taraklı",
+      "lat": 40.406,
+      "lon": 30.476,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1925,
+      "province_id": 54,
+      "name": "Ferizli",
+      "lat": 40.997,
+      "lon": 30.491,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1955,
+      "province_id": 54,
+      "name": "Karapürçek",
+      "lat": 40.612,
+      "lon": 30.506,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1986,
+      "province_id": 54,
+      "name": "Söğütlü",
+      "lat": 40.918,
+      "lon": 30.429,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2068,
+      "province_id": 54,
+      "name": "Adapazarı",
+      "lat": 40.846,
+      "lon": 30.344,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2069,
+      "province_id": 54,
+      "name": "Arifiye",
+      "lat": 40.694,
+      "lon": 30.378,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2070,
+      "province_id": 54,
+      "name": "Erenler",
+      "lat": 40.694,
+      "lon": 30.477,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2071,
+      "province_id": 54,
+      "name": "Serdivan",
+      "lat": 40.788,
+      "lon": 30.297,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1125,
+      "province_id": 55,
+      "name": "Alaçam",
+      "lat": 41.47,
+      "lon": 35.526,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1164,
+      "province_id": 55,
+      "name": "Bafra",
+      "lat": 41.481,
+      "lon": 35.819,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1234,
+      "province_id": 55,
+      "name": "Çarşamba",
+      "lat": 41.162,
+      "lon": 36.7,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1386,
+      "province_id": 55,
+      "name": "Havza",
+      "lat": 41.073,
+      "lon": 35.735,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1452,
+      "province_id": 55,
+      "name": "Kavak",
+      "lat": 41.138,
+      "lon": 36.001,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1501,
+      "province_id": 55,
+      "name": "Ladik",
+      "lat": 40.923,
+      "lon": 35.946,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1676,
+      "province_id": 55,
+      "name": "Terme",
+      "lat": 41.149,
+      "lon": 37.012,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1712,
+      "province_id": 55,
+      "name": "Vezirköprü",
+      "lat": 41.181,
+      "lon": 35.32,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1763,
+      "province_id": 55,
+      "name": "Asarcık",
+      "lat": 41.023,
+      "lon": 36.283,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1830,
+      "province_id": 55,
+      "name": "19 Mayıs",
+      "lat": 41.488,
+      "lon": 36.054,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1838,
+      "province_id": 55,
+      "name": "Salıpazarı",
+      "lat": 41.042,
+      "lon": 36.832,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1849,
+      "province_id": 55,
+      "name": "Tekkeköy",
+      "lat": 41.151,
+      "lon": 36.49,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1879,
+      "province_id": 55,
+      "name": "Ayvacık",
+      "lat": 40.975,
+      "lon": 36.605,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1993,
+      "province_id": 55,
+      "name": "Yakakent",
+      "lat": 41.577,
+      "lon": 35.398,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2072,
+      "province_id": 55,
+      "name": "Atakum",
+      "lat": 41.337,
+      "lon": 36.132,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2073,
+      "province_id": 55,
+      "name": "Canik",
+      "lat": 41.175,
+      "lon": 36.284,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2074,
+      "province_id": 55,
+      "name": "İlkadım",
+      "lat": 41.23,
+      "lon": 36.189,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1179,
+      "province_id": 56,
+      "name": "Baykan",
+      "lat": 38.145,
+      "lon": 41.79,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1317,
+      "province_id": 56,
+      "name": "Eruh",
+      "lat": 37.738,
+      "lon": 42.079,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1495,
+      "province_id": 56,
+      "name": "Kurtalan",
+      "lat": 37.895,
+      "lon": 41.611,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1575,
+      "province_id": 56,
+      "name": "Pervari",
+      "lat": 37.854,
+      "lon": 42.564,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1620,
+      "province_id": 56,
+      "name": "Merkez",
+      "lat": 37.866,
+      "lon": 41.963,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1662,
+      "province_id": 56,
+      "name": "Şirvan",
+      "lat": 38.082,
+      "lon": 42.145,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1878,
+      "province_id": 56,
+      "name": "Tillo",
+      "lat": 37.945,
+      "lon": 42.035,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1156,
+      "province_id": 57,
+      "name": "Ayancık",
+      "lat": 41.835,
+      "lon": 34.594,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1204,
+      "province_id": 57,
+      "name": "Boyabat",
+      "lat": 41.502,
+      "lon": 34.692,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1290,
+      "province_id": 57,
+      "name": "Durağan",
+      "lat": 41.421,
+      "lon": 35.185,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1314,
+      "province_id": 57,
+      "name": "Erfelek",
+      "lat": 41.854,
+      "lon": 34.882,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1349,
+      "province_id": 57,
+      "name": "Gerze",
+      "lat": 41.745,
+      "lon": 35.129,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1627,
+      "province_id": 57,
+      "name": "Merkez",
+      "lat": 41.889,
+      "lon": 35.055,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1693,
+      "province_id": 57,
+      "name": "Türkeli",
+      "lat": 41.852,
+      "lon": 34.355,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1910,
+      "province_id": 57,
+      "name": "Dikmen",
+      "lat": 41.584,
+      "lon": 35.213,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1981,
+      "province_id": 57,
+      "name": "Saraydüzü",
+      "lat": 41.298,
+      "lon": 34.761,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1282,
+      "province_id": 58,
+      "name": "Divriği",
+      "lat": 39.363,
+      "lon": 38.041,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1342,
+      "province_id": 58,
+      "name": "Gemerek",
+      "lat": 39.283,
+      "lon": 36.036,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1373,
+      "province_id": 58,
+      "name": "Gürün",
+      "lat": 38.803,
+      "lon": 37.178,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1376,
+      "province_id": 58,
+      "name": "Hafik",
+      "lat": 39.878,
+      "lon": 37.375,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1407,
+      "province_id": 58,
+      "name": "İmranlı",
+      "lat": 39.789,
+      "lon": 38.196,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1431,
+      "province_id": 58,
+      "name": "Kangal",
+      "lat": 39.196,
+      "lon": 37.411,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1484,
+      "province_id": 58,
+      "name": "Koyulhisar",
+      "lat": 40.31,
+      "lon": 37.794,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1628,
+      "province_id": 58,
+      "name": "Merkez",
+      "lat": 39.769,
+      "lon": 37.013,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1646,
+      "province_id": 58,
+      "name": "Suşehri",
+      "lat": 40.2,
+      "lon": 38.129,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1650,
+      "province_id": 58,
+      "name": "Şarkışla",
+      "lat": 39.403,
+      "lon": 36.395,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1731,
+      "province_id": 58,
+      "name": "Yıldızeli",
+      "lat": 39.895,
+      "lon": 36.483,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1738,
+      "province_id": 58,
+      "name": "Zara",
+      "lat": 39.831,
+      "lon": 37.772,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1870,
+      "province_id": 58,
+      "name": "Akıncılar",
+      "lat": 40.054,
+      "lon": 38.384,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1875,
+      "province_id": 58,
+      "name": "Altınyayla",
+      "lat": 39.24,
+      "lon": 36.78,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1913,
+      "province_id": 58,
+      "name": "Doğanşar",
+      "lat": 40.169,
+      "lon": 37.56,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1927,
+      "province_id": 58,
+      "name": "Gölova",
+      "lat": 40.071,
+      "lon": 38.64,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1991,
+      "province_id": 58,
+      "name": "Ulaş",
+      "lat": 39.399,
+      "lon": 37.088,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1250,
+      "province_id": 59,
+      "name": "Çerkezköy",
+      "lat": 41.29,
+      "lon": 28.016,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1258,
+      "province_id": 59,
+      "name": "Çorlu",
+      "lat": 41.132,
+      "lon": 27.814,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1388,
+      "province_id": 59,
+      "name": "Hayrabolu",
+      "lat": 41.177,
+      "lon": 27.135,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1511,
+      "province_id": 59,
+      "name": "Malkara",
+      "lat": 40.917,
+      "lon": 26.946,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1538,
+      "province_id": 59,
+      "name": "Muratlı",
+      "lat": 41.163,
+      "lon": 27.481,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1596,
+      "province_id": 59,
+      "name": "Saray",
+      "lat": 41.447,
+      "lon": 27.892,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1652,
+      "province_id": 59,
+      "name": "Şarköy",
+      "lat": 40.688,
+      "lon": 27.153,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1825,
+      "province_id": 59,
+      "name": "Marmaraereğlisi",
+      "lat": 41.028,
+      "lon": 27.883,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2094,
+      "province_id": 59,
+      "name": "Ergene",
+      "lat": 41.296,
+      "lon": 27.717,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2095,
+      "province_id": 59,
+      "name": "Kapaklı",
+      "lat": 41.338,
+      "lon": 27.952,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2096,
+      "province_id": 59,
+      "name": "Süleymanpaşa",
+      "lat": 40.976,
+      "lon": 27.325,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1129,
+      "province_id": 60,
+      "name": "Almus",
+      "lat": 40.31,
+      "lon": 37.001,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1151,
+      "province_id": 60,
+      "name": "Artova",
+      "lat": 40.134,
+      "lon": 36.258,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1308,
+      "province_id": 60,
+      "name": "Erbaa",
+      "lat": 40.71,
+      "lon": 36.607,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1545,
+      "province_id": 60,
+      "name": "Niksar",
+      "lat": 40.563,
+      "lon": 36.864,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1584,
+      "province_id": 60,
+      "name": "Reşadiye",
+      "lat": 40.411,
+      "lon": 37.341,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1679,
+      "province_id": 60,
+      "name": "Merkez",
+      "lat": 40.258,
+      "lon": 36.567,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1690,
+      "province_id": 60,
+      "name": "Turhal",
+      "lat": 40.398,
+      "lon": 36.129,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1740,
+      "province_id": 60,
+      "name": "Zile",
+      "lat": 40.265,
+      "lon": 35.753,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1834,
+      "province_id": 60,
+      "name": "Pazar",
+      "lat": 40.248,
+      "lon": 36.239,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1858,
+      "province_id": 60,
+      "name": "Yeşilyurt",
+      "lat": 39.989,
+      "lon": 36.262,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1883,
+      "province_id": 60,
+      "name": "Başçiftlik",
+      "lat": 40.539,
+      "lon": 37.137,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1987,
+      "province_id": 60,
+      "name": "Sulusaray",
+      "lat": 39.995,
+      "lon": 36.044,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1113,
+      "province_id": 61,
+      "name": "Akçaabat",
+      "lat": 40.964,
+      "lon": 39.51,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1141,
+      "province_id": 61,
+      "name": "Araklı",
+      "lat": 40.751,
+      "lon": 39.965,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1150,
+      "province_id": 61,
+      "name": "Arsin",
+      "lat": 40.841,
+      "lon": 39.921,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1244,
+      "province_id": 61,
+      "name": "Çaykara",
+      "lat": 40.652,
+      "lon": 40.263,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1507,
+      "province_id": 61,
+      "name": "Maçka",
+      "lat": 40.761,
+      "lon": 39.535,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1548,
+      "province_id": 61,
+      "name": "Of",
+      "lat": 40.872,
+      "lon": 40.262,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1647,
+      "province_id": 61,
+      "name": "Sürmene",
+      "lat": 40.825,
+      "lon": 40.073,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1681,
+      "province_id": 61,
+      "name": "Tonya",
+      "lat": 40.851,
+      "lon": 39.286,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1709,
+      "province_id": 61,
+      "name": "Vakfıkebir",
+      "lat": 41.006,
+      "lon": 39.319,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1732,
+      "province_id": 61,
+      "name": "Yomra",
+      "lat": 40.839,
+      "lon": 39.836,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1775,
+      "province_id": 61,
+      "name": "Beşikdüzü",
+      "lat": 41.014,
+      "lon": 39.197,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1842,
+      "province_id": 61,
+      "name": "Şalpazarı",
+      "lat": 40.878,
+      "lon": 39.194,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1896,
+      "province_id": 61,
+      "name": "Çarşıbaşı",
+      "lat": 41.038,
+      "lon": 39.413,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1909,
+      "province_id": 61,
+      "name": "Dernekpazarı",
+      "lat": 40.779,
+      "lon": 40.2,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1917,
+      "province_id": 61,
+      "name": "Düzköy",
+      "lat": 40.866,
+      "lon": 39.392,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1942,
+      "province_id": 61,
+      "name": "Hayrat",
+      "lat": 40.774,
+      "lon": 40.423,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1966,
+      "province_id": 61,
+      "name": "Köprübaşı",
+      "lat": 40.708,
+      "lon": 40.108,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2097,
+      "province_id": 61,
+      "name": "Ortahisar",
+      "lat": 40.898,
+      "lon": 39.755,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1247,
+      "province_id": 62,
+      "name": "Çemişgezek",
+      "lat": 39.04,
+      "lon": 38.927,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1397,
+      "province_id": 62,
+      "name": "Hozat",
+      "lat": 39.108,
+      "lon": 39.217,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1518,
+      "province_id": 62,
+      "name": "Mazgirt",
+      "lat": 38.954,
+      "lon": 39.724,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1541,
+      "province_id": 62,
+      "name": "Nazımiye",
+      "lat": 39.218,
+      "lon": 39.849,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1562,
+      "province_id": 62,
+      "name": "Ovacık",
+      "lat": 39.364,
+      "lon": 39.317,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1574,
+      "province_id": 62,
+      "name": "Pertek",
+      "lat": 38.913,
+      "lon": 39.282,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1581,
+      "province_id": 62,
+      "name": "Pülümür",
+      "lat": 39.461,
+      "lon": 39.966,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1688,
+      "province_id": 62,
+      "name": "Merkez",
+      "lat": 39.139,
+      "lon": 39.525,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1115,
+      "province_id": 63,
+      "name": "Akçakale",
+      "lat": 36.805,
+      "lon": 38.786,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1194,
+      "province_id": 63,
+      "name": "Birecik",
+      "lat": 37.044,
+      "lon": 38.085,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1209,
+      "province_id": 63,
+      "name": "Bozova",
+      "lat": 37.292,
+      "lon": 38.404,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1220,
+      "province_id": 63,
+      "name": "Ceylanpınar",
+      "lat": 36.91,
+      "lon": 39.893,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1378,
+      "province_id": 63,
+      "name": "Halfeti",
+      "lat": 37.292,
+      "lon": 38.014,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1393,
+      "province_id": 63,
+      "name": "Hilvan",
+      "lat": 37.54,
+      "lon": 38.92,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1630,
+      "province_id": 63,
+      "name": "Siverek",
+      "lat": 37.626,
+      "lon": 39.516,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1643,
+      "province_id": 63,
+      "name": "Suruç",
+      "lat": 36.99,
+      "lon": 38.374,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1713,
+      "province_id": 63,
+      "name": "Viranşehir",
+      "lat": 37.274,
+      "lon": 39.775,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1800,
+      "province_id": 63,
+      "name": "Harran",
+      "lat": 36.836,
+      "lon": 39.233,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2091,
+      "province_id": 63,
+      "name": "Eyyübiye",
+      "lat": 36.991,
+      "lon": 39.042,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2092,
+      "province_id": 63,
+      "name": "Haliliye",
+      "lat": 37.241,
+      "lon": 39.105,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2093,
+      "province_id": 63,
+      "name": "Karaköprü",
+      "lat": 37.299,
+      "lon": 38.733,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1170,
+      "province_id": 64,
+      "name": "Banaz",
+      "lat": 38.756,
+      "lon": 29.812,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1323,
+      "province_id": 64,
+      "name": "Eşme",
+      "lat": 38.435,
+      "lon": 28.958,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1436,
+      "province_id": 64,
+      "name": "Karahallı",
+      "lat": 38.358,
+      "lon": 29.529,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1629,
+      "province_id": 64,
+      "name": "Sivaslı",
+      "lat": 38.522,
+      "lon": 29.628,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1697,
+      "province_id": 64,
+      "name": "Ulubey",
+      "lat": 38.375,
+      "lon": 29.29,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1704,
+      "province_id": 64,
+      "name": "Merkez",
+      "lat": 38.678,
+      "lon": 29.252,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1175,
+      "province_id": 65,
+      "name": "Başkale",
+      "lat": 38.058,
+      "lon": 44.098,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1236,
+      "province_id": 65,
+      "name": "Çatak",
+      "lat": 38.003,
+      "lon": 43.072,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1309,
+      "province_id": 65,
+      "name": "Erciş",
+      "lat": 39.135,
+      "lon": 43.359,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1350,
+      "province_id": 65,
+      "name": "Gevaş",
+      "lat": 38.396,
+      "lon": 42.954,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1372,
+      "province_id": 65,
+      "name": "Gürpınar",
+      "lat": 38.125,
+      "lon": 43.625,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1533,
+      "province_id": 65,
+      "name": "Muradiye",
+      "lat": 38.964,
+      "lon": 43.706,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1565,
+      "province_id": 65,
+      "name": "Özalp",
+      "lat": 38.704,
+      "lon": 43.988,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1770,
+      "province_id": 65,
+      "name": "Bahçesaray",
+      "lat": 38.071,
+      "lon": 42.814,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1786,
+      "province_id": 65,
+      "name": "Çaldıran",
+      "lat": 39.136,
+      "lon": 44.016,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1918,
+      "province_id": 65,
+      "name": "Edremit",
+      "lat": 38.399,
+      "lon": 43.328,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1980,
+      "province_id": 65,
+      "name": "Saray",
+      "lat": 38.541,
+      "lon": 44.192,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2098,
+      "province_id": 65,
+      "name": "İpekyolu",
+      "lat": 38.602,
+      "lon": 43.684,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2099,
+      "province_id": 65,
+      "name": "Tuşba",
+      "lat": 38.728,
+      "lon": 43.321,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1117,
+      "province_id": 66,
+      "name": "Akdağmadeni",
+      "lat": 39.714,
+      "lon": 35.873,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1198,
+      "province_id": 66,
+      "name": "Boğazlıyan",
+      "lat": 39.228,
+      "lon": 35.297,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1242,
+      "province_id": 66,
+      "name": "Çayıralan",
+      "lat": 39.37,
+      "lon": 35.701,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1245,
+      "province_id": 66,
+      "name": "Çekerek",
+      "lat": 40.053,
+      "lon": 35.509,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1602,
+      "province_id": 66,
+      "name": "Sarıkaya",
+      "lat": 39.506,
+      "lon": 35.402,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1635,
+      "province_id": 66,
+      "name": "Sorgun",
+      "lat": 39.797,
+      "lon": 35.267,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1655,
+      "province_id": 66,
+      "name": "Şefaatli",
+      "lat": 39.482,
+      "lon": 34.791,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1726,
+      "province_id": 66,
+      "name": "Yerköy",
+      "lat": 39.719,
+      "lon": 34.486,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1733,
+      "province_id": 66,
+      "name": "Merkez",
+      "lat": 39.764,
+      "lon": 34.779,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1877,
+      "province_id": 66,
+      "name": "Aydıncık",
+      "lat": 40.153,
+      "lon": 35.298,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1895,
+      "province_id": 66,
+      "name": "Çandır",
+      "lat": 39.271,
+      "lon": 35.516,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1952,
+      "province_id": 66,
+      "name": "Kadışehri",
+      "lat": 40.001,
+      "lon": 35.835,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1982,
+      "province_id": 66,
+      "name": "Saraykent",
+      "lat": 39.77,
+      "lon": 35.542,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1998,
+      "province_id": 66,
+      "name": "Yenifakılı",
+      "lat": 39.236,
+      "lon": 35.041,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1240,
+      "province_id": 67,
+      "name": "Çaycuma",
+      "lat": 41.454,
+      "lon": 32.103,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1276,
+      "province_id": 67,
+      "name": "Devrek",
+      "lat": 41.171,
+      "lon": 31.967,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1313,
+      "province_id": 67,
+      "name": "Ereğli",
+      "lat": 41.244,
+      "lon": 31.63,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1741,
+      "province_id": 67,
+      "name": "Merkez",
+      "lat": 41.374,
+      "lon": 31.897,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1758,
+      "province_id": 67,
+      "name": "Alaplı",
+      "lat": 41.111,
+      "lon": 31.464,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1926,
+      "province_id": 67,
+      "name": "Gökçebey",
+      "lat": 41.293,
+      "lon": 32.198,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2100,
+      "province_id": 67,
+      "name": "Kilimli",
+      "lat": 41.489,
+      "lon": 31.919,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2101,
+      "province_id": 67,
+      "name": "Kozlu",
+      "lat": 41.358,
+      "lon": 31.727,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1120,
+      "province_id": 68,
+      "name": "Merkez",
+      "lat": 38.378,
+      "lon": 33.91,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1557,
+      "province_id": 68,
+      "name": "Ortaköy",
+      "lat": 38.805,
+      "lon": 34.086,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1860,
+      "province_id": 68,
+      "name": "Ağaçören",
+      "lat": 38.83,
+      "lon": 33.897,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1861,
+      "province_id": 68,
+      "name": "Güzelyurt",
+      "lat": 38.271,
+      "lon": 34.319,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1866,
+      "province_id": 68,
+      "name": "Sarıyahşi",
+      "lat": 38.969,
+      "lon": 33.837,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1921,
+      "province_id": 68,
+      "name": "Eskil",
+      "lat": 38.327,
+      "lon": 33.371,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1932,
+      "province_id": 68,
+      "name": "Gülağaç",
+      "lat": 38.431,
+      "lon": 34.298,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2106,
+      "province_id": 68,
+      "name": "Sultanhanı",
+      "lat": 38.25,
+      "lon": 33.605,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1176,
+      "province_id": 69,
+      "name": "Merkez",
+      "lat": 40.269,
+      "lon": 40.202,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1767,
+      "province_id": 69,
+      "name": "Aydıntepe",
+      "lat": 40.455,
+      "lon": 40.096,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1788,
+      "province_id": 69,
+      "name": "Demirözü",
+      "lat": 40.096,
+      "lon": 39.804,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1316,
+      "province_id": 70,
+      "name": "Ermenek",
+      "lat": 36.651,
+      "lon": 32.907,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1439,
+      "province_id": 70,
+      "name": "Merkez",
+      "lat": 37.194,
+      "lon": 33.331,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1768,
+      "province_id": 70,
+      "name": "Ayrancı",
+      "lat": 37.309,
+      "lon": 33.853,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1862,
+      "province_id": 70,
+      "name": "Kazımkarabekir",
+      "lat": 37.286,
+      "lon": 32.924,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1884,
+      "province_id": 70,
+      "name": "Başyayla",
+      "lat": 36.725,
+      "lon": 32.706,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1983,
+      "province_id": 70,
+      "name": "Sarıveliler",
+      "lat": 36.618,
+      "lon": 32.567,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1268,
+      "province_id": 71,
+      "name": "Delice",
+      "lat": 39.975,
+      "lon": 34.047,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1463,
+      "province_id": 71,
+      "name": "Keskin",
+      "lat": 39.639,
+      "lon": 33.689,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1469,
+      "province_id": 71,
+      "name": "Merkez",
+      "lat": 39.874,
+      "lon": 33.572,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1638,
+      "province_id": 71,
+      "name": "Sulakyurt",
+      "lat": 40.194,
+      "lon": 33.794,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1880,
+      "province_id": 71,
+      "name": "Bahşılı",
+      "lat": 39.726,
+      "lon": 33.326,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1882,
+      "province_id": 71,
+      "name": "Balışeyh",
+      "lat": 39.946,
+      "lon": 33.751,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1901,
+      "province_id": 71,
+      "name": "Çelebi",
+      "lat": 39.484,
+      "lon": 33.506,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1954,
+      "province_id": 71,
+      "name": "Karakeçili",
+      "lat": 39.556,
+      "lon": 33.372,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1992,
+      "province_id": 71,
+      "name": "Yahşihan",
+      "lat": 39.902,
+      "lon": 33.405,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1174,
+      "province_id": 72,
+      "name": "Merkez",
+      "lat": 37.897,
+      "lon": 41.15,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1184,
+      "province_id": 72,
+      "name": "Beşiri",
+      "lat": 37.907,
+      "lon": 41.319,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1345,
+      "province_id": 72,
+      "name": "Gercüş",
+      "lat": 37.64,
+      "lon": 41.395,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1487,
+      "province_id": 72,
+      "name": "Kozluk",
+      "lat": 38.206,
+      "lon": 41.402,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1607,
+      "province_id": 72,
+      "name": "Sason",
+      "lat": 38.402,
+      "lon": 41.439,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1941,
+      "province_id": 72,
+      "name": "Hasankeyf",
+      "lat": 37.691,
+      "lon": 41.464,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1189,
+      "province_id": 73,
+      "name": "Beytüşşebap",
+      "lat": 37.592,
+      "lon": 43.102,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1223,
+      "province_id": 73,
+      "name": "Cizre",
+      "lat": 37.281,
+      "lon": 42.112,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1403,
+      "province_id": 73,
+      "name": "İdil",
+      "lat": 37.277,
+      "lon": 41.778,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1623,
+      "province_id": 73,
+      "name": "Silopi",
+      "lat": 37.266,
+      "lon": 42.486,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1661,
+      "province_id": 73,
+      "name": "Merkez",
+      "lat": 37.541,
+      "lon": 42.38,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1698,
+      "province_id": 73,
+      "name": "Uludere",
+      "lat": 37.432,
+      "lon": 42.912,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1931,
+      "province_id": 73,
+      "name": "Güçlükonak",
+      "lat": 37.535,
+      "lon": 41.95,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1172,
+      "province_id": 74,
+      "name": "Merkez",
+      "lat": 41.549,
+      "lon": 32.356,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1496,
+      "province_id": 74,
+      "name": "Kurucaşile",
+      "lat": 41.786,
+      "lon": 32.665,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1701,
+      "province_id": 74,
+      "name": "Ulus",
+      "lat": 41.543,
+      "lon": 32.652,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1761,
+      "province_id": 74,
+      "name": "Amasra",
+      "lat": 41.742,
+      "lon": 32.496,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1144,
+      "province_id": 75,
+      "name": "Merkez",
+      "lat": 41.062,
+      "lon": 42.704,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1252,
+      "province_id": 75,
+      "name": "Çıldır",
+      "lat": 41.19,
+      "lon": 43.141,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1356,
+      "province_id": 75,
+      "name": "Göle",
+      "lat": 40.834,
+      "lon": 42.658,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1380,
+      "province_id": 75,
+      "name": "Hanak",
+      "lat": 41.289,
+      "lon": 42.813,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1579,
+      "province_id": 75,
+      "name": "Posof",
+      "lat": 41.486,
+      "lon": 42.674,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2008,
+      "province_id": 75,
+      "name": "Damal",
+      "lat": 41.357,
+      "lon": 42.856,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1142,
+      "province_id": 76,
+      "name": "Aralık",
+      "lat": 39.811,
+      "lon": 44.467,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1398,
+      "province_id": 76,
+      "name": "Merkez",
+      "lat": 39.874,
+      "lon": 44.03,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1692,
+      "province_id": 76,
+      "name": "Tuzluca",
+      "lat": 39.956,
+      "lon": 43.571,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 2011,
+      "province_id": 76,
+      "name": "Karakoyunlu",
+      "lat": 39.956,
+      "lon": 44.217,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1716,
+      "province_id": 77,
+      "name": "Merkez",
+      "lat": 40.597,
+      "lon": 29.265,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2019,
+      "province_id": 77,
+      "name": "Altınova",
+      "lat": 40.647,
+      "lon": 29.474,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2020,
+      "province_id": 77,
+      "name": "Armutlu",
+      "lat": 40.524,
+      "lon": 28.892,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2021,
+      "province_id": 77,
+      "name": "Çınarcık",
+      "lat": 40.605,
+      "lon": 29.047,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2022,
+      "province_id": 77,
+      "name": "Çiftlikköy",
+      "lat": 40.629,
+      "lon": 29.386,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2026,
+      "province_id": 77,
+      "name": "Termal",
+      "lat": 40.584,
+      "lon": 29.173,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1296,
+      "province_id": 78,
+      "name": "Eflani",
+      "lat": 41.431,
+      "lon": 32.985,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1321,
+      "province_id": 78,
+      "name": "Eskipazar",
+      "lat": 40.926,
+      "lon": 32.567,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1433,
+      "province_id": 78,
+      "name": "Merkez",
+      "lat": 41.175,
+      "lon": 32.621,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1561,
+      "province_id": 78,
+      "name": "Ovacık",
+      "lat": 41.056,
+      "lon": 32.944,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1587,
+      "province_id": 78,
+      "name": "Safranbolu",
+      "lat": 41.342,
+      "lon": 32.738,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1856,
+      "province_id": 78,
+      "name": "Yenice",
+      "lat": 41.173,
+      "lon": 32.307,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1476,
+      "province_id": 79,
+      "name": "Merkez",
+      "lat": 36.753,
+      "lon": 37.158,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2023,
+      "province_id": 79,
+      "name": "Elbeyli",
+      "lat": 36.732,
+      "lon": 37.463,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2024,
+      "province_id": 79,
+      "name": "Musabeyli",
+      "lat": 36.918,
+      "lon": 36.988,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2025,
+      "province_id": 79,
+      "name": "Polateli",
+      "lat": 36.848,
+      "lon": 37.119,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1165,
+      "province_id": 80,
+      "name": "Bahçe",
+      "lat": 37.217,
+      "lon": 36.594,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1423,
+      "province_id": 80,
+      "name": "Kadirli",
+      "lat": 37.442,
+      "lon": 36.17,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1560,
+      "province_id": 80,
+      "name": "Merkez",
+      "lat": 37.085,
+      "lon": 36.3,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1743,
+      "province_id": 80,
+      "name": "Düziçi",
+      "lat": 37.299,
+      "lon": 36.444,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2027,
+      "province_id": 80,
+      "name": "Hasanbeyli",
+      "lat": 37.093,
+      "lon": 36.519,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2028,
+      "province_id": 80,
+      "name": "Sumbas",
+      "lat": 37.542,
+      "lon": 36.034,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2029,
+      "province_id": 80,
+      "name": "Toprakkale",
+      "lat": 37.059,
+      "lon": 36.116,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1116,
+      "province_id": 81,
+      "name": "Akçakoca",
+      "lat": 41.027,
+      "lon": 31.149,
+      "is_priority_energy_zone": true
+    },
+    {
+      "id": 1292,
+      "province_id": 81,
+      "name": "Merkez",
+      "lat": 40.812,
+      "lon": 31.165,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1730,
+      "province_id": 81,
+      "name": "Yığılca",
+      "lat": 40.943,
+      "lon": 31.448,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1784,
+      "province_id": 81,
+      "name": "Cumayeri",
+      "lat": 40.916,
+      "lon": 30.928,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1794,
+      "province_id": 81,
+      "name": "Gölyaka",
+      "lat": 40.736,
+      "lon": 30.975,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 1905,
+      "province_id": 81,
+      "name": "Çilimli",
+      "lat": 40.9,
+      "lon": 31.05,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2017,
+      "province_id": 81,
+      "name": "Gümüşova",
+      "lat": 40.81,
+      "lon": 30.913,
+      "is_priority_energy_zone": false
+    },
+    {
+      "id": 2031,
+      "province_id": 81,
+      "name": "Kaynaşlı",
+      "lat": 40.75,
+      "lon": 31.327,
+      "is_priority_energy_zone": false
+    }
+  ]
+}

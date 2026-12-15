@@ -1,0 +1,828 @@
+{
+  "metadata": {
+    "title": "Türkiye 81 il referans verisi",
+    "source": "TurkiyeAPI (ucretsiz acik API) - https://turkiyeapi.dev/api/v1/provinces",
+    "source_url": "https://turkiyeapi.dev/api/v1/provinces",
+    "attribution": "Province reference data: TurkiyeAPI (https://turkiyeapi.dev)",
+    "retrieved_at": "2026-12-15",
+    "coordinate_reference_system": "WGS84 (EPSG:4326)",
+    "record_count": 81,
+    "region_corrections_applied": {
+      "Çankırı": "İç Anadolu",
+      "Hakkari": "Doğu Anadolu"
+    },
+    "notes": "installed_wind_mw ve installed_solar_mw alanlari EPDK/EPIAS ETL isleri tarafindan guncellenene kadar 0.0 baslangic degeridir; seed komutu mevcut kurulu guc degerlerinin uzerine yazmaz. Cankiri (Ic Anadolu) ve Hakkari (Dogu Anadolu) bolgeleri kaynak hatasi nedeniyle duzeltilmistir."
+  },
+  "provinces": [
+    {
+      "id": 1,
+      "plate_code": 1,
+      "name": "Adana",
+      "region": "Akdeniz",
+      "lat": 37.001667,
+      "lon": 35.328889,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 2,
+      "plate_code": 2,
+      "name": "Adıyaman",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.764722,
+      "lon": 38.278611,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 3,
+      "plate_code": 3,
+      "name": "Afyonkarahisar",
+      "region": "Ege",
+      "lat": 38.750278,
+      "lon": 30.556667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 4,
+      "plate_code": 4,
+      "name": "Ağrı",
+      "region": "Doğu Anadolu",
+      "lat": 39.719444,
+      "lon": 43.050556,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 5,
+      "plate_code": 5,
+      "name": "Amasya",
+      "region": "Karadeniz",
+      "lat": 40.649722,
+      "lon": 35.835278,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 6,
+      "plate_code": 6,
+      "name": "Ankara",
+      "region": "İç Anadolu",
+      "lat": 39.92077,
+      "lon": 32.85411,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 7,
+      "plate_code": 7,
+      "name": "Antalya",
+      "region": "Akdeniz",
+      "lat": 36.88414,
+      "lon": 30.70563,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 8,
+      "plate_code": 8,
+      "name": "Artvin",
+      "region": "Karadeniz",
+      "lat": 41.18222,
+      "lon": 41.81889,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 9,
+      "plate_code": 9,
+      "name": "Aydın",
+      "region": "Ege",
+      "lat": 37.84444,
+      "lon": 27.84556,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 10,
+      "plate_code": 10,
+      "name": "Balıkesir",
+      "region": "Marmara",
+      "lat": 39.64861,
+      "lon": 27.8825,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 11,
+      "plate_code": 11,
+      "name": "Bilecik",
+      "region": "Marmara",
+      "lat": 40.14556,
+      "lon": 29.97917,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 12,
+      "plate_code": 12,
+      "name": "Bingöl",
+      "region": "Doğu Anadolu",
+      "lat": 38.885,
+      "lon": 40.49861,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 13,
+      "plate_code": 13,
+      "name": "Bitlis",
+      "region": "Doğu Anadolu",
+      "lat": 38.39528,
+      "lon": 42.12361,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 14,
+      "plate_code": 14,
+      "name": "Bolu",
+      "region": "Karadeniz",
+      "lat": 40.73528,
+      "lon": 31.60639,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 15,
+      "plate_code": 15,
+      "name": "Burdur",
+      "region": "Akdeniz",
+      "lat": 37.72111,
+      "lon": 30.29056,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 16,
+      "plate_code": 16,
+      "name": "Bursa",
+      "region": "Marmara",
+      "lat": 40.18222,
+      "lon": 29.06111,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 17,
+      "plate_code": 17,
+      "name": "Çanakkale",
+      "region": "Marmara",
+      "lat": 40.15556,
+      "lon": 26.41444,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 18,
+      "plate_code": 18,
+      "name": "Çankırı",
+      "region": "İç Anadolu",
+      "lat": 40.6,
+      "lon": 33.61667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 19,
+      "plate_code": 19,
+      "name": "Çorum",
+      "region": "Karadeniz",
+      "lat": 40.55056,
+      "lon": 34.95556,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 20,
+      "plate_code": 20,
+      "name": "Denizli",
+      "region": "Ege",
+      "lat": 37.77639,
+      "lon": 29.08611,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 21,
+      "plate_code": 21,
+      "name": "Diyarbakır",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.91417,
+      "lon": 40.23056,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 22,
+      "plate_code": 22,
+      "name": "Edirne",
+      "region": "Marmara",
+      "lat": 41.67083,
+      "lon": 26.55556,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 23,
+      "plate_code": 23,
+      "name": "Elazığ",
+      "region": "Doğu Anadolu",
+      "lat": 38.68056,
+      "lon": 39.22639,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 24,
+      "plate_code": 24,
+      "name": "Erzincan",
+      "region": "Doğu Anadolu",
+      "lat": 39.75,
+      "lon": 39.5,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 25,
+      "plate_code": 25,
+      "name": "Erzurum",
+      "region": "Doğu Anadolu",
+      "lat": 39.90861,
+      "lon": 41.27694,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 26,
+      "plate_code": 26,
+      "name": "Eskişehir",
+      "region": "İç Anadolu",
+      "lat": 39.77639,
+      "lon": 30.52056,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 27,
+      "plate_code": 27,
+      "name": "Gaziantep",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.06667,
+      "lon": 37.38333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 28,
+      "plate_code": 28,
+      "name": "Giresun",
+      "region": "Karadeniz",
+      "lat": 40.91667,
+      "lon": 38.4,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 29,
+      "plate_code": 29,
+      "name": "Gümüşhane",
+      "region": "Karadeniz",
+      "lat": 40.45,
+      "lon": 39.48333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 30,
+      "plate_code": 30,
+      "name": "Hakkari",
+      "region": "Doğu Anadolu",
+      "lat": 37.58333,
+      "lon": 43.73333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 31,
+      "plate_code": 31,
+      "name": "Hatay",
+      "region": "Akdeniz",
+      "lat": 36.2,
+      "lon": 36.16667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 32,
+      "plate_code": 32,
+      "name": "Isparta",
+      "region": "Akdeniz",
+      "lat": 37.76667,
+      "lon": 30.55,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 33,
+      "plate_code": 33,
+      "name": "Mersin",
+      "region": "Akdeniz",
+      "lat": 36.8,
+      "lon": 34.63333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 34,
+      "plate_code": 34,
+      "name": "İstanbul",
+      "region": "Marmara",
+      "lat": 41.01384,
+      "lon": 28.94966,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 35,
+      "plate_code": 35,
+      "name": "İzmir",
+      "region": "Ege",
+      "lat": 38.41885,
+      "lon": 27.12872,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 36,
+      "plate_code": 36,
+      "name": "Kars",
+      "region": "Doğu Anadolu",
+      "lat": 40.60833,
+      "lon": 43.08333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 37,
+      "plate_code": 37,
+      "name": "Kastamonu",
+      "region": "Karadeniz",
+      "lat": 41.38889,
+      "lon": 33.78222,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 38,
+      "plate_code": 38,
+      "name": "Kayseri",
+      "region": "İç Anadolu",
+      "lat": 38.73111,
+      "lon": 35.47889,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 39,
+      "plate_code": 39,
+      "name": "Kırklareli",
+      "region": "Marmara",
+      "lat": 41.73333,
+      "lon": 27.21667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 40,
+      "plate_code": 40,
+      "name": "Kırşehir",
+      "region": "İç Anadolu",
+      "lat": 39.14222,
+      "lon": 34.17056,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 41,
+      "plate_code": 41,
+      "name": "Kocaeli",
+      "region": "Marmara",
+      "lat": 40.76667,
+      "lon": 29.91667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 42,
+      "plate_code": 42,
+      "name": "Konya",
+      "region": "İç Anadolu",
+      "lat": 37.86667,
+      "lon": 32.48333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 43,
+      "plate_code": 43,
+      "name": "Kütahya",
+      "region": "Ege",
+      "lat": 39.41667,
+      "lon": 29.98333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 44,
+      "plate_code": 44,
+      "name": "Malatya",
+      "region": "Doğu Anadolu",
+      "lat": 38.355,
+      "lon": 38.305,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 45,
+      "plate_code": 45,
+      "name": "Manisa",
+      "region": "Ege",
+      "lat": 38.61361,
+      "lon": 27.42694,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 46,
+      "plate_code": 46,
+      "name": "Kahramanmaraş",
+      "region": "Akdeniz",
+      "lat": 37.58333,
+      "lon": 36.93333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 47,
+      "plate_code": 47,
+      "name": "Mardin",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.31111,
+      "lon": 40.74361,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 48,
+      "plate_code": 48,
+      "name": "Muğla",
+      "region": "Ege",
+      "lat": 37.21667,
+      "lon": 28.36667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 49,
+      "plate_code": 49,
+      "name": "Muş",
+      "region": "Doğu Anadolu",
+      "lat": 38.74444,
+      "lon": 41.49611,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 50,
+      "plate_code": 50,
+      "name": "Nevşehir",
+      "region": "İç Anadolu",
+      "lat": 38.62444,
+      "lon": 34.72306,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 51,
+      "plate_code": 51,
+      "name": "Niğde",
+      "region": "İç Anadolu",
+      "lat": 37.96667,
+      "lon": 34.68333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 52,
+      "plate_code": 52,
+      "name": "Ordu",
+      "region": "Karadeniz",
+      "lat": 40.98333,
+      "lon": 37.88333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 53,
+      "plate_code": 53,
+      "name": "Rize",
+      "region": "Karadeniz",
+      "lat": 41.02083,
+      "lon": 40.52361,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 54,
+      "plate_code": 54,
+      "name": "Sakarya",
+      "region": "Marmara",
+      "lat": 40.76667,
+      "lon": 30.41667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 55,
+      "plate_code": 55,
+      "name": "Samsun",
+      "region": "Karadeniz",
+      "lat": 41.28639,
+      "lon": 36.33139,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 56,
+      "plate_code": 56,
+      "name": "Siirt",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.94444,
+      "lon": 41.93333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 57,
+      "plate_code": 57,
+      "name": "Sinop",
+      "region": "Karadeniz",
+      "lat": 42.02361,
+      "lon": 35.15306,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 58,
+      "plate_code": 58,
+      "name": "Sivas",
+      "region": "İç Anadolu",
+      "lat": 39.74722,
+      "lon": 37.0175,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 59,
+      "plate_code": 59,
+      "name": "Tekirdağ",
+      "region": "Marmara",
+      "lat": 40.98333,
+      "lon": 27.51667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 60,
+      "plate_code": 60,
+      "name": "Tokat",
+      "region": "Karadeniz",
+      "lat": 40.31667,
+      "lon": 36.55,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 61,
+      "plate_code": 61,
+      "name": "Trabzon",
+      "region": "Karadeniz",
+      "lat": 41.0,
+      "lon": 39.73333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 62,
+      "plate_code": 62,
+      "name": "Tunceli",
+      "region": "Doğu Anadolu",
+      "lat": 39.11667,
+      "lon": 39.53333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 63,
+      "plate_code": 63,
+      "name": "Şanlıurfa",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.15,
+      "lon": 38.8,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 64,
+      "plate_code": 64,
+      "name": "Uşak",
+      "region": "Ege",
+      "lat": 38.68333,
+      "lon": 29.41667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 65,
+      "plate_code": 65,
+      "name": "Van",
+      "region": "Doğu Anadolu",
+      "lat": 38.5,
+      "lon": 43.4,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 66,
+      "plate_code": 66,
+      "name": "Yozgat",
+      "region": "İç Anadolu",
+      "lat": 39.81667,
+      "lon": 34.81667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 67,
+      "plate_code": 67,
+      "name": "Zonguldak",
+      "region": "Karadeniz",
+      "lat": 41.45,
+      "lon": 31.8,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 68,
+      "plate_code": 68,
+      "name": "Aksaray",
+      "region": "İç Anadolu",
+      "lat": 38.36667,
+      "lon": 34.03333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 69,
+      "plate_code": 69,
+      "name": "Bayburt",
+      "region": "Karadeniz",
+      "lat": 40.25,
+      "lon": 40.21667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 70,
+      "plate_code": 70,
+      "name": "Karaman",
+      "region": "İç Anadolu",
+      "lat": 37.18333,
+      "lon": 33.21667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 71,
+      "plate_code": 71,
+      "name": "Kırıkkale",
+      "region": "İç Anadolu",
+      "lat": 39.85,
+      "lon": 33.51667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 72,
+      "plate_code": 72,
+      "name": "Batman",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.88333,
+      "lon": 41.13333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 73,
+      "plate_code": 73,
+      "name": "Şırnak",
+      "region": "Güneydoğu Anadolu",
+      "lat": 37.51667,
+      "lon": 42.46667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 74,
+      "plate_code": 74,
+      "name": "Bartın",
+      "region": "Karadeniz",
+      "lat": 41.63333,
+      "lon": 32.33333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 75,
+      "plate_code": 75,
+      "name": "Ardahan",
+      "region": "Doğu Anadolu",
+      "lat": 41.10833,
+      "lon": 42.7,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 76,
+      "plate_code": 76,
+      "name": "Iğdır",
+      "region": "Doğu Anadolu",
+      "lat": 39.91667,
+      "lon": 44.03333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 77,
+      "plate_code": 77,
+      "name": "Yalova",
+      "region": "Marmara",
+      "lat": 40.65,
+      "lon": 29.26667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 78,
+      "plate_code": 78,
+      "name": "Karabük",
+      "region": "Karadeniz",
+      "lat": 41.2,
+      "lon": 32.63333,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 79,
+      "plate_code": 79,
+      "name": "Kilis",
+      "region": "Güneydoğu Anadolu",
+      "lat": 36.71667,
+      "lon": 37.11667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 80,
+      "plate_code": 80,
+      "name": "Osmaniye",
+      "region": "Akdeniz",
+      "lat": 37.06667,
+      "lon": 36.25,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    },
+    {
+      "id": 81,
+      "plate_code": 81,
+      "name": "Düzce",
+      "region": "Karadeniz",
+      "lat": 40.83333,
+      "lon": 31.16667,
+      "installed_wind_mw": 0.0,
+      "installed_solar_mw": 0.0
+    }
+  ]
+}

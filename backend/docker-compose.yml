@@ -1,0 +1,190 @@
+# Enerji Radar TR — single-host stack for Oracle Cloud Always Free ARM VM (also
+# runs on amd64). Only Caddy publishes ports (80/443); PostgreSQL and Redis stay
+# on the private compose network.
+#
+#   cp .env.example .env   # set POSTGRES_PASSWORD, DOMAIN, ACME_EMAIL ...
+#   docker compose up -d --build
+#   curl -fsS http://localhost/health/ready   # (https://localhost with -k on default self-signed cert)
+#
+# Note: values below use ${VAR:-default} interpolation from backend/.env (or the
+# shell environment), so the stack also starts without a .env file for a local
+# trial (with development defaults — never use the defaults in production).
+
+name: enerji-radar-tr
+
+x-backend-env: &backend-env
+  APP_NAME: ${APP_NAME:-enerji-radar-tr-api}
+  APP_VERSION: ${APP_VERSION:-0.1.0}
+  APP_ENV: ${APP_ENV:-prod}
+  DEBUG: ${DEBUG:-false}
+  LOG_LEVEL: ${LOG_LEVEL:-INFO}
+  API_V1_PREFIX: ${API_V1_PREFIX:-/api/v1}
+  DATABASE_URL: postgresql+asyncpg://${POSTGRES_USER:-enerji}:${POSTGRES_PASSWORD:-enerji_dev_password}@db:5432/${POSTGRES_DB:-enerji_radar}
+  DB_ECHO: ${DB_ECHO:-false}
+  DB_POOL_SIZE: ${DB_POOL_SIZE:-5}
+  DB_MAX_OVERFLOW: ${DB_MAX_OVERFLOW:-10}
+  DB_POOL_RECYCLE_SECONDS: ${DB_POOL_RECYCLE_SECONDS:-1800}
+  REDIS_URL: redis://redis:6379/0
+  REDIS_SOCKET_TIMEOUT_SECONDS: ${REDIS_SOCKET_TIMEOUT_SECONDS:-2.0}
+  HEALTH_CHECK_TIMEOUT_SECONDS: ${HEALTH_CHECK_TIMEOUT_SECONDS:-2.0}
+  CORS_ORIGINS: ${CORS_ORIGINS:-}
+  ADS_ENABLED: ${ADS_ENABLED:-false}
+  WEATHER_PROVIDER: ${WEATHER_PROVIDER:-open_meteo_free}
+  R2_ENABLED: ${R2_ENABLED:-false}
+  FCM_ENABLED: ${FCM_ENABLED:-false}
+  EPIAS_CAS_URL: ${EPIAS_CAS_URL:-https://giris.epias.com.tr/cas/v1/tickets}
+  EPIAS_ELECTRICITY_BASE_URL: ${EPIAS_ELECTRICITY_BASE_URL:-https://seffaflik.epias.com.tr/electricity-service/v1}
+  EPIAS_NATURAL_GAS_BASE_URL: ${EPIAS_NATURAL_GAS_BASE_URL:-https://seffaflik.epias.com.tr/natural-gas-service/v1}
+  EPIAS_REPORTING_BASE_URL: ${EPIAS_REPORTING_BASE_URL:-https://seffaflik.epias.com.tr/reporting-service/v1}
+  EPIAS_USERNAME: ${EPIAS_USERNAME:-}
+  EPIAS_PASSWORD: ${EPIAS_PASSWORD:-}
+  EPIAS_RATE_LIMIT_PER_SECOND: ${EPIAS_RATE_LIMIT_PER_SECOND:-5}
+  EPIAS_MAX_CONCURRENCY: ${EPIAS_MAX_CONCURRENCY:-4}
+  EPIAS_MAX_RETRIES: ${EPIAS_MAX_RETRIES:-4}
+  EPIAS_TGT_TTL_SECONDS: ${EPIAS_TGT_TTL_SECONDS:-6000}
+  EPIAS_REQUEST_TIMEOUT_SECONDS: ${EPIAS_REQUEST_TIMEOUT_SECONDS:-30}
+  TCMB_EVDS_API_KEY: ${TCMB_EVDS_API_KEY:-}
+  TCMB_EVDS_BASE_URL: ${TCMB_EVDS_BASE_URL:-https://evds2.tcmb.gov.tr/service/evds}
+  TCMB_EVDS_SERIES: ${TCMB_EVDS_SERIES:-TP.DK.USD.A-TP.DK.EUR.A}
+  ENTSOE_API_KEY: ${ENTSOE_API_KEY:-}
+  ENTSOE_BASE_URL: ${ENTSOE_BASE_URL:-https://web-api.tp.entsoe.eu/api}
+  R2_ACCOUNT_ID: ${R2_ACCOUNT_ID:-}
+  R2_ACCESS_KEY_ID: ${R2_ACCESS_KEY_ID:-}
+  R2_SECRET_ACCESS_KEY: ${R2_SECRET_ACCESS_KEY:-}
+  R2_BUCKET: ${R2_BUCKET:-}
+  R2_PUBLIC_BASE_URL: ${R2_PUBLIC_BASE_URL:-}
+
+x-logging: &default-logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-enerji_radar}
+      POSTGRES_USER: ${POSTGRES_USER:-enerji}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-enerji_dev_password}
+      TZ: UTC
+      PGTZ: UTC
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+    logging: *default-logging
+    networks:
+      - backend
+    # 5432 is intentionally NOT published — PostgreSQL is only reachable inside the compose network.
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command:
+      - redis-server
+      - --appendonly
+      - "yes"
+      - --maxmemory
+      - 256mb
+      - --maxmemory-policy
+      - allkeys-lru
+    volumes:
+      - redisdata:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 10
+    logging: *default-logging
+    networks:
+      - backend
+
+  migrate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: enerji-radar-tr-backend:${APP_VERSION:-0.1.0}
+    restart: "no"
+    environment:
+      <<: *backend-env
+    command: ["sh", "-c", "alembic upgrade head && python -m app.etl.seed_locations"]
+    depends_on:
+      db:
+        condition: service_healthy
+    logging: *default-logging
+    networks:
+      - backend
+
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: enerji-radar-tr-backend:${APP_VERSION:-0.1.0}
+    restart: unless-stopped
+    environment:
+      <<: *backend-env
+    command:
+      - uvicorn
+      - app.main:app
+      - --host
+      - 0.0.0.0
+      - --port
+      - "8000"
+      - --proxy-headers
+      - --forwarded-allow-ips
+      - "*"
+    expose:
+      - "8000"
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      migrate:
+        condition: service_completed_successfully
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fsS http://127.0.0.1:8000/health/ready || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    logging: *default-logging
+    networks:
+      - backend
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+      ACME_EMAIL: ${ACME_EMAIL:-}
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      api:
+        condition: service_healthy
+    logging: *default-logging
+    networks:
+      - backend
+
+volumes:
+  pgdata:
+  redisdata:
+  caddy_data:
+  caddy_config:
+
+networks:
+  backend:
+    driver: bridge

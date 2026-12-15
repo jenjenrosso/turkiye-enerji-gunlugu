@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.keystore
+*.jks
+google-services.json
+GoogleService-Info.plist
+firebase-credentials*.json
+
+# Local databases / logs
+*.db
+*.sqlite3
+*.log
+.coverage
+htmlcov/

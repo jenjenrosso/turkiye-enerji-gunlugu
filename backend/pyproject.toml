@@ -1,0 +1,21 @@
+[project]
+name = "enerji-radar-tr-backend"
+version = "0.1.0"
+description = "Türkiye enerji piyasası bağımsız analiz platformu — FastAPI backend & ETL"
+requires-python = ">=3.12"
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "live: canlı dış servis entegrasyon testleri (RUN_LIVE_* ortam değişkenleriyle etkinleştirilir)",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
