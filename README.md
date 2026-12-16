@@ -132,7 +132,7 @@ flutter build apk --release --dart-define=API_BASE_URL=https://api.enerjiradar.e
 - **Anonim kullanım**: Favoriler ve alarmlar cihazda (SharedPreferences) saklanır; Google girişi isteğe bağlıdır ve Firebase yapılandırılmadıysa uygulama çökmeden açıklayıcı mesaj gösterir.
 - **Grafikler**: fl_chart (zaman serisi, bar, üretim karma çubuğu) · **Harita**: flutter_map + OpenStreetMap.
 - **Android**: `applicationId tr.enerjiradar.enerji_radar`, minSdk 24, yalnızca `INTERNET` + `POST_NOTIFICATIONS`, cleartext kapalı, özel uygulama ikonu, release imzalama `android/key.properties` (yoksa debug anahtarıyla imzalanır).
-- **APK**: GitHub Actions [`android-ci.yml`](.github/workflows/android-ci.yml) analyze + test + APK/AAB derler ve `releases/enerji-radar-tr-v1.0.0.apk` dosyasını repoya işler. Varsayılan APK **demo/çevrimdışı** derlemedir (canlı API URL'si derleme anında verilir).
+- **APK**: GitHub Actions [`android-ci.yml`](.github/workflows/android-ci.yml) analyze + test + APK/AAB derler ve `releases/enerji-radar-tr-v1.0.0.apk` dosyasını repoya işler. Varsayılan APK **demo/çevrimdışı** derlemedir. Canlı sürüm için Actions → **Android CI & Release APK** → **Run workflow** ekranında `api_base_url` alanına HTTPS API adresinizi yazın; çıktı `releases/enerji-radar-tr-v1.0.0-live.apk` olur (ayrıntı: [`docs/canli_apk_rehberi.md`](docs/canli_apk_rehberi.md)).
 
 ## Testler
 
@@ -143,6 +143,7 @@ flutter build apk --release --dart-define=API_BASE_URL=https://api.enerjiradar.e
 
 ## Dokümantasyon
 
+- [`docs/canli_apk_rehberi.md`](docs/canli_apk_rehberi.md) — canlı veriyle APK derleme (GitHub Actions ekranından `API_BASE_URL` girme) adım adım rehberi
 - [`docs/api_faz3.md`](docs/api_faz3.md) — REST API sözleşmeleri
 - [`docs/etl_faz1.md`](docs/etl_faz1.md) — ETL, mock modu, zamanlayıcı, analitik
 - [`docs/veri_kaynaklari_seed.md`](docs/veri_kaynaklari_seed.md) — coğrafi seed kaynakları ve lisanslar

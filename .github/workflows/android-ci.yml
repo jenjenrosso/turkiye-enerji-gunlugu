@@ -11,6 +11,17 @@ on:
       - "mobile/**"
       - ".github/workflows/android-ci.yml"
   workflow_dispatch:
+    inputs:
+      api_base_url:
+        description: "Canlı API kök adresi (örn. https://api.ornek.com). Boş bırakılırsa demo/çevrimdışı derleme üretilir."
+        required: false
+        default: ""
+        type: string
+      google_server_client_id:
+        description: "Opsiyonel: Google Sign-In Web client ID (Firebase yapılandırılmışsa)."
+        required: false
+        default: ""
+        type: string
 
 permissions:
   contents: write
@@ -21,7 +32,7 @@ concurrency:
 
 jobs:
   android:
-    name: Analyze, test & build release APK (demo/offline default)
+    name: Analyze, test & build release APK
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -47,6 +58,37 @@ jobs:
       - name: Install dependencies
         run: flutter pub get
 
+      - name: Resolve build options (API_BASE_URL / optional Google client)
+        id: opts
+        env:
+          API_URL_INPUT: ${{ inputs.api_base_url }}
+          GOOGLE_CLIENT_INPUT: ${{ inputs.google_server_client_id }}
+        run: |
+          set -euo pipefail
+          API_URL="$(printf '%s' "$API_URL_INPUT" | tr -d '[:space:]')"
+          CLIENT_ID="$(printf '%s' "$GOOGLE_CLIENT_INPUT" | tr -d '[:space:]')"
+          DEFINES=""
+          SUFFIX=""
+          if [ -n "$API_URL" ]; then
+            if [[ "$API_URL" != https://* ]]; then
+              echo "::error::api_base_url https:// ile baslamali (ornek: https://api.ornek.com)"
+              exit 1
+            fi
+            API_URL="${API_URL%/}"
+            DEFINES="--dart-define=API_BASE_URL=$API_URL"
+            SUFFIX="-live"
+          fi
+          if [ -n "$CLIENT_ID" ]; then
+            DEFINES="$DEFINES --dart-define=GOOGLE_SERVER_CLIENT_ID=$CLIENT_ID"
+          fi
+          APK_FILE="enerji-radar-tr-v1.0.0${SUFFIX}.apk"
+          {
+            echo "defines=$DEFINES"
+            echo "suffix=$SUFFIX"
+            echo "apk_file=$APK_FILE"
+          } >> "$GITHUB_OUTPUT"
+          echo "APK: $APK_FILE | dart-define: ${DEFINES:-<yok, demo derlemesi>}"
+
       - name: Analyze
         run: flutter analyze
 
@@ -54,44 +96,51 @@ jobs:
         run: flutter test --reporter expanded
 
       - name: Build release APK (universal)
-        run: flutter build apk --release --build-name 1.0.0 --build-number 1
+        run: flutter build apk --release --build-name 1.0.0 --build-number 1 ${{ steps.opts.outputs.defines }}
 
       - name: Build release App Bundle (AAB)
-        run: flutter build appbundle --release --build-name 1.0.0 --build-number 1
+        run: flutter build appbundle --release --build-name 1.0.0 --build-number 1 ${{ steps.opts.outputs.defines }}
 
       - name: Stage release artifacts
+        env:
+          APK_FILE: ${{ steps.opts.outputs.apk_file }}
         run: |
+          set -euo pipefail
           mkdir -p ../releases
-          cp build/app/outputs/flutter-apk/app-release.apk ../releases/enerji-radar-tr-v1.0.0.apk
-          (cd ../releases && sha256sum enerji-radar-tr-v1.0.0.apk > enerji-radar-tr-v1.0.0.apk.sha256)
-          ls -lh ../releases
+          cp build/app/outputs/flutter-apk/app-release.apk "../releases/$APK_FILE"
+          (cd ../releases && sha256sum "$APK_FILE" > "$APK_FILE.sha256")
+          ls -lh "../releases/$APK_FILE" "../releases/$APK_FILE.sha256"
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: enerji-radar-tr-v1.0.0-apk
+          name: enerji-radar-tr-v1.0.0${{ steps.opts.outputs.suffix }}-apk
           path: |
-            releases/enerji-radar-tr-v1.0.0.apk
-            releases/enerji-radar-tr-v1.0.0.apk.sha256
+            releases/${{ steps.opts.outputs.apk_file }}
+            releases/${{ steps.opts.outputs.apk_file }}.sha256
           if-no-files-found: error
 
       - name: Upload AAB artifact
         uses: actions/upload-artifact@v4
         with:
-          name: enerji-radar-tr-v1.0.0-aab-unsigned-for-play
+          name: enerji-radar-tr-v1.0.0${{ steps.opts.outputs.suffix }}-aab-unsigned-for-play
           path: mobile/build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
 
       - name: Commit APK to releases/ (main only)
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         working-directory: .
+        env:
+          APK_FILE: ${{ steps.opts.outputs.apk_file }}
+          SUFFIX: ${{ steps.opts.outputs.suffix }}
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add releases/enerji-radar-tr-v1.0.0.apk releases/enerji-radar-tr-v1.0.0.apk.sha256
+          git add "releases/$APK_FILE" "releases/$APK_FILE.sha256"
           if git diff --cached --quiet; then
             echo "APK unchanged; nothing to commit."
           else
-            git commit -m "CI: Enerji Radar TR v1.0.0 APK (demo/offline build) [skip ci]"
+            git commit -m "CI: Enerji Radar TR v1.0.0${SUFFIX} APK [skip ci]"
             git push
           fi
